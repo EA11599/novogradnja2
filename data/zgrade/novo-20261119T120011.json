@@ -12260,7 +12260,14 @@
       "zupanija": "Osječko-baranjska županija",
       "validFrom": "2026-11-17T13:55:30Z",
       "changeset": 192080823,
-      "osmUser": "TheBladecatcher"
+      "osmUser": "TheBladecatcher",
+      "dguNovaAdresaPoklapanje": {
+        "street": "Zvečaj",
+        "houseNumber": "1",
+        "datum": "2026-11-23",
+        "udaljenostM": 22.3,
+        "unutarObrisa": false
+      }
     },
     {
       "id": "way/1580570383",
