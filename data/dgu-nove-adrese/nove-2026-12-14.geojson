@@ -1,0 +1,2251 @@
+{
+  "type": "FeatureCollection",
+  "datum": "2026-12-14",
+  "count": 132,
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.402016,
+          45.155188
+        ]
+      },
+      "properties": {
+        "street": "Ulica Ivana Filipovića",
+        "houseNumber": "51A",
+        "settlement": "Velika Kopanica",
+        "postcode": "35221",
+        "city": "Velika Kopanica"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.057818,
+          45.187056
+        ]
+      },
+      "properties": {
+        "street": "Firov kraj",
+        "houseNumber": "96",
+        "settlement": "Bukovlje",
+        "postcode": "35209",
+        "city": "Bukovlje"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.072139,
+          45.19922
+        ]
+      },
+      "properties": {
+        "street": "Ulica Antuna Matije Reljkovića",
+        "houseNumber": "20",
+        "settlement": "Bukovlje",
+        "postcode": "35209",
+        "city": "Bukovlje"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.514854,
+          43.067893
+        ]
+      },
+      "properties": {
+        "street": "Šišin",
+        "houseNumber": "43",
+        "settlement": "Desne",
+        "postcode": "20344",
+        "city": "Komin (Dalmacija)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.623537,
+          43.082907
+        ]
+      },
+      "properties": {
+        "street": "Ulica Dr. Franje Tuđmana",
+        "houseNumber": "18",
+        "settlement": "Vid",
+        "postcode": "20352",
+        "city": "Vid"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.87321,
+          42.765853
+        ]
+      },
+      "properties": {
+        "street": "Put sv. Martina",
+        "houseNumber": "5",
+        "settlement": "Lastovo",
+        "postcode": "20290",
+        "city": "Lastovo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.882802,
+          45.813718
+        ]
+      },
+      "properties": {
+        "street": "Kozjačka ulica",
+        "houseNumber": "24",
+        "settlement": "Zagreb",
+        "postcode": "10090",
+        "city": "Zagreb-Susedgrad"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.883044,
+          45.813784
+        ]
+      },
+      "properties": {
+        "street": "Kozjačka ulica",
+        "houseNumber": "22",
+        "settlement": "Zagreb",
+        "postcode": "10090",
+        "city": "Zagreb-Susedgrad"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.990976,
+          45.731641
+        ]
+      },
+      "properties": {
+        "street": "Odranski vijenac",
+        "houseNumber": "15",
+        "settlement": "Odra",
+        "postcode": "10020",
+        "city": "Zagreb-Novi Zagreb"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.167988,
+          45.865414
+        ]
+      },
+      "properties": {
+        "street": "Ulica Ljudevita Gaja",
+        "houseNumber": "70",
+        "settlement": "Žerjavinec",
+        "postcode": "10360",
+        "city": "Sesvete"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.898599,
+          45.745061
+        ]
+      },
+      "properties": {
+        "street": "Stara cesta",
+        "houseNumber": "32C",
+        "settlement": "Hrvatski Leskovac",
+        "postcode": "10257",
+        "city": "Brezovica"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.054719,
+          45.809626
+        ]
+      },
+      "properties": {
+        "street": "Ulica Zdravka Štosa",
+        "houseNumber": "10",
+        "settlement": "Zagreb",
+        "postcode": "10040",
+        "city": "Zagreb-Dubrava"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.166001,
+          45.811019
+        ]
+      },
+      "properties": {
+        "street": "Željeznička ulica",
+        "houseNumber": "78A",
+        "settlement": "Sesvete",
+        "postcode": "10361",
+        "city": "Sesvete-Kraljevec"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.891192,
+          45.735145
+        ]
+      },
+      "properties": {
+        "street": "Demerska ulica",
+        "houseNumber": "4",
+        "settlement": "Demerje",
+        "postcode": "10257",
+        "city": "Brezovica"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.852137,
+          44.890761
+        ]
+      },
+      "properties": {
+        "street": "Ulica Veli vrh - Via Monte Grande",
+        "houseNumber": "5",
+        "settlement": "Pula",
+        "postcode": "52100",
+        "city": "Pula (Pola)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.113586,
+          45.135873
+        ]
+      },
+      "properties": {
+        "street": "Frižolini",
+        "houseNumber": "148O",
+        "settlement": "Nedešćina",
+        "postcode": "52231",
+        "city": "Nedešćina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.909141,
+          44.919803
+        ]
+      },
+      "properties": {
+        "street": "Loborika",
+        "houseNumber": "120A",
+        "settlement": "Loborika",
+        "postcode": "52206",
+        "city": "Marčana"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.012513,
+          45.013146
+        ]
+      },
+      "properties": {
+        "street": "Beloći",
+        "houseNumber": "12",
+        "settlement": "Rebići",
+        "postcode": "52207",
+        "city": "Barban"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.807987,
+          44.933907
+        ]
+      },
+      "properties": {
+        "street": "Vodnjanska cesta - Via Dignano",
+        "houseNumber": "49F",
+        "settlement": "Fažana",
+        "postcode": "52212",
+        "city": "Fažana (Fasana)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.940804,
+          44.828475
+        ]
+      },
+      "properties": {
+        "street": "Vrčevan",
+        "houseNumber": "187B",
+        "settlement": "Medulin",
+        "postcode": "52203",
+        "city": "Medulin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.893314,
+          44.852726
+        ]
+      },
+      "properties": {
+        "street": "Medulinska cesta - Via Medolino",
+        "houseNumber": "83A",
+        "settlement": "Pula",
+        "postcode": "52100",
+        "city": "Pula (Pola)"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          13.972085,
+          45.118009
+        ]
+      },
+      "properties": {
+        "street": "Pohmani",
+        "houseNumber": "23",
+        "settlement": "Rudani",
+        "postcode": "52341",
+        "city": "Žminj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.546737,
+          45.506996
+        ]
+      },
+      "properties": {
+        "street": "Antuna Mihanovića",
+        "houseNumber": "9B",
+        "settlement": "Karlovac",
+        "postcode": "47000",
+        "city": "Karlovac"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.351406,
+          45.370336
+        ]
+      },
+      "properties": {
+        "street": "Skukani",
+        "houseNumber": "19C",
+        "settlement": "Skukani",
+        "postcode": "47262",
+        "city": "Generalski Stol"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.824716,
+          46.158639
+        ]
+      },
+      "properties": {
+        "street": "Ulica Antuna Mihanovića",
+        "houseNumber": "14A",
+        "settlement": "Koprivnica",
+        "postcode": "48000",
+        "city": "Koprivnica"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.411577,
+          46.072942
+        ]
+      },
+      "properties": {
+        "street": "Donja Rijeka",
+        "houseNumber": "220",
+        "settlement": "Donja Rijeka",
+        "postcode": "48268",
+        "city": "Gornja Rijeka"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.533327,
+          46.026965
+        ]
+      },
+      "properties": {
+        "street": "Prigorska ulica",
+        "houseNumber": "49",
+        "settlement": "Križevci",
+        "postcode": "48260",
+        "city": "Križevci"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.789513,
+          46.173056
+        ]
+      },
+      "properties": {
+        "street": "Marijanska ulica",
+        "houseNumber": "30A",
+        "settlement": "Koprivnica",
+        "postcode": "48000",
+        "city": "Koprivnica"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.142653,
+          46.110134
+        ]
+      },
+      "properties": {
+        "street": "Vižanovec",
+        "houseNumber": "76",
+        "settlement": "Vižanovec",
+        "postcode": "49254",
+        "city": "Belec"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.761177,
+          46.009444
+        ]
+      },
+      "properties": {
+        "street": "Radakovo",
+        "houseNumber": "110",
+        "settlement": "Radakovo",
+        "postcode": "49294",
+        "city": "Kraljevec na Sutli"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.912751,
+          45.964609
+        ]
+      },
+      "properties": {
+        "street": "Strmec Stubički",
+        "houseNumber": "152A",
+        "settlement": "Strmec Stubički",
+        "postcode": "49244",
+        "city": "Stubičke Toplice"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.899764,
+          46.092916
+        ]
+      },
+      "properties": {
+        "street": "Dukovec",
+        "houseNumber": "31A",
+        "settlement": "Dukovec",
+        "postcode": "49223",
+        "city": "Sveti Križ Začretje"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.938333,
+          45.948007
+        ]
+      },
+      "properties": {
+        "street": "Pila",
+        "houseNumber": "57A",
+        "settlement": "Pila",
+        "postcode": "49244",
+        "city": "Stubičke Toplice"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.97569,
+          46.08123
+        ]
+      },
+      "properties": {
+        "street": "Brestovec Orehovički",
+        "houseNumber": "58A",
+        "settlement": "Brestovec Orehovički",
+        "postcode": "49228",
+        "city": "Brestovec Orehovički"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.923589,
+          46.021731
+        ]
+      },
+      "properties": {
+        "street": "Lug Zabočki",
+        "houseNumber": "56D",
+        "settlement": "Lug Zabočki",
+        "postcode": "49210",
+        "city": "Zabok"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.262183,
+          44.870134
+        ]
+      },
+      "properties": {
+        "street": "Ivana Gundulića",
+        "houseNumber": "4A",
+        "settlement": "Otočac",
+        "postcode": "53220",
+        "city": "Otočac"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.781617,
+          44.646342
+        ]
+      },
+      "properties": {
+        "street": "Jakišnica",
+        "houseNumber": "255D",
+        "settlement": "Jakišnica",
+        "postcode": "53294",
+        "city": "Lun"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.454819,
+          46.390132
+        ]
+      },
+      "properties": {
+        "street": "Poduzetnička ulica",
+        "houseNumber": "5",
+        "settlement": "Čakovec",
+        "postcode": "40000",
+        "city": "Čakovec"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.378255,
+          46.368942
+        ]
+      },
+      "properties": {
+        "street": "Antuna Mutvara",
+        "houseNumber": "2",
+        "settlement": "Nedelišće",
+        "postcode": "40305",
+        "city": "Nedelišće"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.412888,
+          46.372099
+        ]
+      },
+      "properties": {
+        "street": "Ulica Marka Kovača",
+        "houseNumber": "1B",
+        "settlement": "Strahoninec",
+        "postcode": "40000",
+        "city": "Čakovec"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.412978,
+          46.37215
+        ]
+      },
+      "properties": {
+        "street": "Prvomajska",
+        "houseNumber": "13C",
+        "settlement": "Strahoninec",
+        "postcode": "40000",
+        "city": "Čakovec"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.526783,
+          46.381578
+        ]
+      },
+      "properties": {
+        "street": "Ulica Ivana Vurušića",
+        "houseNumber": "18",
+        "settlement": "Mala Subotica",
+        "postcode": "40321",
+        "city": "Mala Subotica"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.422795,
+          46.367303
+        ]
+      },
+      "properties": {
+        "street": "Štuk",
+        "houseNumber": "6",
+        "settlement": "Savska Ves",
+        "postcode": "40000",
+        "city": "Čakovec"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.428099,
+          46.365262
+        ]
+      },
+      "properties": {
+        "street": "Radnička",
+        "houseNumber": "165",
+        "settlement": "Savska Ves",
+        "postcode": "40000",
+        "city": "Čakovec"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.42801,
+          46.365255
+        ]
+      },
+      "properties": {
+        "street": "Radnička",
+        "houseNumber": "167",
+        "settlement": "Savska Ves",
+        "postcode": "40000",
+        "city": "Čakovec"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.427919,
+          46.365244
+        ]
+      },
+      "properties": {
+        "street": "Radnička",
+        "houseNumber": "169",
+        "settlement": "Savska Ves",
+        "postcode": "40000",
+        "city": "Čakovec"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.422685,
+          46.366993
+        ]
+      },
+      "properties": {
+        "street": "J. Bajkovca",
+        "houseNumber": "52",
+        "settlement": "Strahoninec",
+        "postcode": "40000",
+        "city": "Čakovec"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.412557,
+          45.308612
+        ]
+      },
+      "properties": {
+        "street": "Matije Gupca",
+        "houseNumber": "9/2",
+        "settlement": "Đakovo",
+        "postcode": "31400",
+        "city": "Đakovo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.846918,
+          45.52751
+        ]
+      },
+      "properties": {
+        "street": "Dravska",
+        "houseNumber": "46C",
+        "settlement": "Sarvaš",
+        "postcode": "31000",
+        "city": "Osijek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.731442,
+          45.505867
+        ]
+      },
+      "properties": {
+        "street": "Cetinska",
+        "houseNumber": "17",
+        "settlement": "Tenja",
+        "postcode": "31207",
+        "city": "Tenja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.763412,
+          45.502108
+        ]
+      },
+      "properties": {
+        "street": "Ulica Fra Grge Martića",
+        "houseNumber": "25",
+        "settlement": "Tenja",
+        "postcode": "31207",
+        "city": "Tenja"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.620989,
+          45.524841
+        ]
+      },
+      "properties": {
+        "street": "Grobljanska",
+        "houseNumber": "1F",
+        "settlement": "Briješće",
+        "postcode": "31000",
+        "city": "Osijek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.643563,
+          45.567181
+        ]
+      },
+      "properties": {
+        "street": "Ulica Šándora Petöfia",
+        "houseNumber": "123A",
+        "settlement": "Osijek",
+        "postcode": "31000",
+        "city": "Osijek"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          17.795796,
+          45.338371
+        ]
+      },
+      "properties": {
+        "street": "Trapari",
+        "houseNumber": "34",
+        "settlement": "Trapari",
+        "postcode": "34310",
+        "city": "Pleternica"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.715223,
+          45.1756
+        ]
+      },
+      "properties": {
+        "street": "Gornja draga",
+        "houseNumber": "46D",
+        "settlement": "Crikvenica",
+        "postcode": "51260",
+        "city": "Crikvenica"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.922177,
+          45.47761
+        ]
+      },
+      "properties": {
+        "street": "Podstene",
+        "houseNumber": "19A",
+        "settlement": "Podstene",
+        "postcode": "51312",
+        "city": "Brod Moravice"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.635925,
+          45.22498
+        ]
+      },
+      "properties": {
+        "street": "Šepci",
+        "houseNumber": "20",
+        "settlement": "Jadranovo",
+        "postcode": "51264",
+        "city": "Jadranovo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.662435,
+          45.146016
+        ]
+      },
+      "properties": {
+        "street": "Nova cesta",
+        "houseNumber": "2A",
+        "settlement": "Šilo",
+        "postcode": "51515",
+        "city": "Šilo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.524099,
+          45.100567
+        ]
+      },
+      "properties": {
+        "street": "Sveti Ivan",
+        "houseNumber": "43",
+        "settlement": "Sveti Ivan",
+        "postcode": "51511",
+        "city": "Malinska"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.628615,
+          45.008588
+        ]
+      },
+      "properties": {
+        "street": "Starobašćanska ulica",
+        "houseNumber": "55",
+        "settlement": "Punat",
+        "postcode": "51521",
+        "city": "Punat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.722891,
+          44.841699
+        ]
+      },
+      "properties": {
+        "street": "Lopar",
+        "houseNumber": "15A",
+        "settlement": "Lopar",
+        "postcode": "51281",
+        "city": "Lopar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.711374,
+          45.166505
+        ]
+      },
+      "properties": {
+        "street": "Lunkovo",
+        "houseNumber": "48",
+        "settlement": "Crikvenica",
+        "postcode": "51260",
+        "city": "Crikvenica"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.256926,
+          45.288534
+        ]
+      },
+      "properties": {
+        "street": "Ivulići",
+        "houseNumber": "66D",
+        "settlement": "Liganj",
+        "postcode": "51415",
+        "city": "Lovran"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.63241,
+          45.010736
+        ]
+      },
+      "properties": {
+        "street": "Starobašćanska ulica",
+        "houseNumber": "21B",
+        "settlement": "Punat",
+        "postcode": "51521",
+        "city": "Punat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.635617,
+          45.019104
+        ]
+      },
+      "properties": {
+        "street": "Ulica Pelinković",
+        "houseNumber": "20",
+        "settlement": "Punat",
+        "postcode": "51521",
+        "city": "Punat"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.524912,
+          45.103369
+        ]
+      },
+      "properties": {
+        "street": "Sveti Anton",
+        "houseNumber": "2A",
+        "settlement": "Sveti Anton",
+        "postcode": "51511",
+        "city": "Malinska"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.680181,
+          45.216363
+        ]
+      },
+      "properties": {
+        "street": "Tribalj",
+        "houseNumber": "1F",
+        "settlement": "Tribalj",
+        "postcode": "51243",
+        "city": "Tribalj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.680305,
+          45.216426
+        ]
+      },
+      "properties": {
+        "street": "Tribalj",
+        "houseNumber": "1G",
+        "settlement": "Tribalj",
+        "postcode": "51243",
+        "city": "Tribalj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.680409,
+          45.216484
+        ]
+      },
+      "properties": {
+        "street": "Tribalj",
+        "houseNumber": "1H",
+        "settlement": "Tribalj",
+        "postcode": "51243",
+        "city": "Tribalj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          14.680515,
+          45.21653
+        ]
+      },
+      "properties": {
+        "street": "Tribalj",
+        "houseNumber": "1I",
+        "settlement": "Tribalj",
+        "postcode": "51243",
+        "city": "Tribalj"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.761325,
+          43.852299
+        ]
+      },
+      "properties": {
+        "street": "Grabovci",
+        "houseNumber": "5A",
+        "settlement": "Grabovci",
+        "postcode": "22215",
+        "city": "Zaton"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.924716,
+          43.599817
+        ]
+      },
+      "properties": {
+        "street": "Tepli Bok",
+        "houseNumber": "8",
+        "settlement": "Primošten",
+        "postcode": "22202",
+        "city": "Primošten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.924685,
+          43.599994
+        ]
+      },
+      "properties": {
+        "street": "Tepli Bok",
+        "houseNumber": "10",
+        "settlement": "Primošten",
+        "postcode": "22202",
+        "city": "Primošten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.92431,
+          43.600047
+        ]
+      },
+      "properties": {
+        "street": "Tepli Bok",
+        "houseNumber": "12",
+        "settlement": "Primošten",
+        "postcode": "22202",
+        "city": "Primošten"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.795317,
+          43.752792
+        ]
+      },
+      "properties": {
+        "street": "Ulica Srima XXI",
+        "houseNumber": "28",
+        "settlement": "Srima",
+        "postcode": "22211",
+        "city": "Vodice"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.586428,
+          43.817628
+        ]
+      },
+      "properties": {
+        "street": "Ulica Požari",
+        "houseNumber": "10",
+        "settlement": "Murter",
+        "postcode": "22243",
+        "city": "Murter"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.783699,
+          43.766395
+        ]
+      },
+      "properties": {
+        "street": "Boškovića Ruđera",
+        "houseNumber": "60B",
+        "settlement": "Vodice",
+        "postcode": "22211",
+        "city": "Vodice"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.843562,
+          43.759848
+        ]
+      },
+      "properties": {
+        "street": "Guberine",
+        "houseNumber": "11D",
+        "settlement": "Šibenik",
+        "postcode": "22000",
+        "city": "Šibenik"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.971579,
+          45.34883
+        ]
+      },
+      "properties": {
+        "street": "Ulica bana Josipa Jelačića",
+        "houseNumber": "2B",
+        "settlement": "Novska",
+        "postcode": "44330",
+        "city": "Novska"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.40487,
+          45.480279
+        ]
+      },
+      "properties": {
+        "street": "Kornatska ulica",
+        "houseNumber": "11",
+        "settlement": "Sisak",
+        "postcode": "44000",
+        "city": "Sisak"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.586981,
+          43.621528
+        ]
+      },
+      "properties": {
+        "street": "Dicmo Osoje",
+        "houseNumber": "37A",
+        "settlement": "Dicmo Osoje",
+        "postcode": "21232",
+        "city": "Dicmo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.363751,
+          43.558032
+        ]
+      },
+      "properties": {
+        "street": "Cesta pape Ivana Pavla II.",
+        "houseNumber": "165",
+        "settlement": "Kaštel Lukšić",
+        "postcode": "21215",
+        "city": "Kaštel Lukšić"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.453263,
+          43.167011
+        ]
+      },
+      "properties": {
+        "street": "Ulica Marina Gazarovića",
+        "houseNumber": "48",
+        "settlement": "Hvar",
+        "postcode": "21450",
+        "city": "Hvar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.089863,
+          43.042448
+        ]
+      },
+      "properties": {
+        "street": "Penica",
+        "houseNumber": "11A",
+        "settlement": "Komiža",
+        "postcode": "21485",
+        "city": "Komiža"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.462699,
+          43.544329
+        ]
+      },
+      "properties": {
+        "street": "Bunje",
+        "houseNumber": "76",
+        "settlement": "Solin",
+        "postcode": "21210",
+        "city": "Solin"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.509464,
+          43.558068
+        ]
+      },
+      "properties": {
+        "street": "Petra Kružića",
+        "houseNumber": "19",
+        "settlement": "Klis",
+        "postcode": "21231",
+        "city": "Klis"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.543919,
+          43.493797
+        ]
+      },
+      "properties": {
+        "street": "Kraljice Jelene",
+        "houseNumber": "39",
+        "settlement": "Podstrana - Miljevac",
+        "postcode": "21312",
+        "city": "Podstrana"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.543749,
+          43.493875
+        ]
+      },
+      "properties": {
+        "street": "Kraljice Jelene",
+        "houseNumber": "37",
+        "settlement": "Podstrana - Miljevac",
+        "postcode": "21312",
+        "city": "Podstrana"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.484265,
+          46.237691
+        ]
+      },
+      "properties": {
+        "street": "Novakovščak",
+        "houseNumber": "156",
+        "settlement": "Novakovec",
+        "postcode": "42203",
+        "city": "Jalžabet"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.047568,
+          46.241364
+        ]
+      },
+      "properties": {
+        "street": "Žarovnica",
+        "houseNumber": "24D",
+        "settlement": "Žarovnica",
+        "postcode": "42250",
+        "city": "Lepoglava"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          19.06161,
+          45.334968
+        ]
+      },
+      "properties": {
+        "street": "Vučedol",
+        "houseNumber": "252B",
+        "settlement": "Vukovar",
+        "postcode": "32000",
+        "city": "Vukovar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          18.707581,
+          45.294619
+        ]
+      },
+      "properties": {
+        "street": "Bošnjaci",
+        "houseNumber": "211/1",
+        "settlement": "Ivankovo",
+        "postcode": "32281",
+        "city": "Ivankovo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.345551,
+          44.278241
+        ]
+      },
+      "properties": {
+        "street": "Ražanac X",
+        "houseNumber": "39B",
+        "settlement": "Ražanac",
+        "postcode": "23248",
+        "city": "Ražanac"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.24996,
+          44.131161
+        ]
+      },
+      "properties": {
+        "street": "Ulica Nenada Mataka",
+        "houseNumber": "22B",
+        "settlement": "Zadar",
+        "postcode": "23000",
+        "city": "Zadar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.549172,
+          44.220333
+        ]
+      },
+      "properties": {
+        "street": "Maslenica Ulica Jaseničkih žrtava",
+        "houseNumber": "30",
+        "settlement": "Maslenica",
+        "postcode": "23243",
+        "city": "Jasenice"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.250124,
+          44.148301
+        ]
+      },
+      "properties": {
+        "street": "Put Vrela",
+        "houseNumber": "74G",
+        "settlement": "Zadar",
+        "postcode": "23000",
+        "city": "Zadar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.374608,
+          44.179161
+        ]
+      },
+      "properties": {
+        "street": "Ulica Hrvatskog proljeća",
+        "houseNumber": "14",
+        "settlement": "Poličnik",
+        "postcode": "23241",
+        "city": "Poličnik"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.217502,
+          44.321145
+        ]
+      },
+      "properties": {
+        "street": "Put Mrta",
+        "houseNumber": "95D",
+        "settlement": "Vlašići",
+        "postcode": "23249",
+        "city": "Povljana"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.47074,
+          43.942988
+        ]
+      },
+      "properties": {
+        "street": "Savska ul.",
+        "houseNumber": "7B",
+        "settlement": "Biograd na Moru",
+        "postcode": "23210",
+        "city": "Biograd na Moru"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.055119,
+          44.28758
+        ]
+      },
+      "properties": {
+        "street": "Put Pedinke",
+        "houseNumber": "34A",
+        "settlement": "Vir",
+        "postcode": "23234",
+        "city": "Vir"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.212352,
+          44.26478
+        ]
+      },
+      "properties": {
+        "street": "Frankopanska ulica",
+        "houseNumber": "7",
+        "settlement": "Vrsi",
+        "postcode": "23235",
+        "city": "Vrsi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.28637,
+          44.212856
+        ]
+      },
+      "properties": {
+        "street": "Put Mirila",
+        "houseNumber": "40",
+        "settlement": "Poljica",
+        "postcode": "23235",
+        "city": "Vrsi"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.103034,
+          44.132776
+        ]
+      },
+      "properties": {
+        "street": "Ružmarinova ulica",
+        "houseNumber": "21",
+        "settlement": "Ugljan",
+        "postcode": "23275",
+        "city": "Ugljan"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.352889,
+          44.280922
+        ]
+      },
+      "properties": {
+        "street": "Ražanac XV",
+        "houseNumber": "22B",
+        "settlement": "Ražanac",
+        "postcode": "23248",
+        "city": "Ražanac"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.064393,
+          44.314768
+        ]
+      },
+      "properties": {
+        "street": "Smratina VI",
+        "houseNumber": "10",
+        "settlement": "Vir",
+        "postcode": "23234",
+        "city": "Vir"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.467308,
+          44.207341
+        ]
+      },
+      "properties": {
+        "street": "Ulica sv. Duha",
+        "houseNumber": "19",
+        "settlement": "Posedarje",
+        "postcode": "23242",
+        "city": "Posedarje"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.493219,
+          44.213588
+        ]
+      },
+      "properties": {
+        "street": "Jadranska ulica",
+        "houseNumber": "2P",
+        "settlement": "Posedarje",
+        "postcode": "23242",
+        "city": "Posedarje"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.299304,
+          44.248358
+        ]
+      },
+      "properties": {
+        "street": "Ljubački stanovi ulica I",
+        "houseNumber": "17C",
+        "settlement": "Ljubač",
+        "postcode": "23248",
+        "city": "Ražanac"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.285195,
+          44.17419
+        ]
+      },
+      "properties": {
+        "street": "Put Lokvine",
+        "houseNumber": "9",
+        "settlement": "Briševo",
+        "postcode": "23000",
+        "city": "Zadar"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.70501,
+          45.914722
+        ]
+      },
+      "properties": {
+        "street": "Vodovodna ulica",
+        "houseNumber": "59",
+        "settlement": "Kraj Donji",
+        "postcode": "10299",
+        "city": "Marija Gorica"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.728226,
+          45.884724
+        ]
+      },
+      "properties": {
+        "street": "Ulica braće Žagmeštar",
+        "houseNumber": "18A",
+        "settlement": "Donji Laduč",
+        "postcode": "10292",
+        "city": "Šenkovec"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.893573,
+          45.532336
+        ]
+      },
+      "properties": {
+        "street": "Zdenac",
+        "houseNumber": "30B",
+        "settlement": "Lijevo Sredičko",
+        "postcode": "10451",
+        "city": "Pisarovina"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.248219,
+          45.810232
+        ]
+      },
+      "properties": {
+        "street": "Ulica Željka Filipovića",
+        "houseNumber": "17",
+        "settlement": "Dugo Selo",
+        "postcode": "10370",
+        "city": "Dugo Selo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.791075,
+          45.865194
+        ]
+      },
+      "properties": {
+        "street": "Mokrička ulica",
+        "houseNumber": "35B",
+        "settlement": "Zaprešić",
+        "postcode": "10290",
+        "city": "Zaprešić"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.256753,
+          46.036482
+        ]
+      },
+      "properties": {
+        "street": "Bedenica",
+        "houseNumber": "54A",
+        "settlement": "Bedenica",
+        "postcode": "10381",
+        "city": "Bedenica"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.023296,
+          45.711097
+        ]
+      },
+      "properties": {
+        "street": "Ulica Vojka Miklaušića",
+        "houseNumber": "21",
+        "settlement": "Donja Lomnica",
+        "postcode": "10412",
+        "city": "Donja Lomnica"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.739653,
+          45.685927
+        ]
+      },
+      "properties": {
+        "street": "Matulinova",
+        "houseNumber": "32",
+        "settlement": "Klinča Sela",
+        "postcode": "10450",
+        "city": "Jastrebarsko"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.739541,
+          45.685926
+        ]
+      },
+      "properties": {
+        "street": "Matulinova",
+        "houseNumber": "32/1",
+        "settlement": "Klinča Sela",
+        "postcode": "10450",
+        "city": "Jastrebarsko"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.739431,
+          45.685932
+        ]
+      },
+      "properties": {
+        "street": "Matulinova",
+        "houseNumber": "32/2",
+        "settlement": "Klinča Sela",
+        "postcode": "10450",
+        "city": "Jastrebarsko"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.73931,
+          45.685941
+        ]
+      },
+      "properties": {
+        "street": "Matulinova",
+        "houseNumber": "32/3",
+        "settlement": "Klinča Sela",
+        "postcode": "10450",
+        "city": "Jastrebarsko"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.73918,
+          45.685948
+        ]
+      },
+      "properties": {
+        "street": "Matulinova",
+        "houseNumber": "32/4",
+        "settlement": "Klinča Sela",
+        "postcode": "10450",
+        "city": "Jastrebarsko"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.739066,
+          45.685953
+        ]
+      },
+      "properties": {
+        "street": "Matulinova",
+        "houseNumber": "32/5",
+        "settlement": "Klinča Sela",
+        "postcode": "10450",
+        "city": "Jastrebarsko"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.739035,
+          45.685822
+        ]
+      },
+      "properties": {
+        "street": "Matulinova",
+        "houseNumber": "32/6",
+        "settlement": "Klinča Sela",
+        "postcode": "10450",
+        "city": "Jastrebarsko"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.739186,
+          45.685817
+        ]
+      },
+      "properties": {
+        "street": "Matulinova",
+        "houseNumber": "32/7",
+        "settlement": "Klinča Sela",
+        "postcode": "10450",
+        "city": "Jastrebarsko"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.739312,
+          45.685807
+        ]
+      },
+      "properties": {
+        "street": "Matulinova",
+        "houseNumber": "32/8",
+        "settlement": "Klinča Sela",
+        "postcode": "10450",
+        "city": "Jastrebarsko"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.739422,
+          45.685804
+        ]
+      },
+      "properties": {
+        "street": "Matulinova",
+        "houseNumber": "32/9",
+        "settlement": "Klinča Sela",
+        "postcode": "10450",
+        "city": "Jastrebarsko"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.739523,
+          45.685798
+        ]
+      },
+      "properties": {
+        "street": "Matulinova",
+        "houseNumber": "32/10",
+        "settlement": "Klinča Sela",
+        "postcode": "10450",
+        "city": "Jastrebarsko"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.739618,
+          45.685795
+        ]
+      },
+      "properties": {
+        "street": "Matulinova",
+        "houseNumber": "32/11",
+        "settlement": "Klinča Sela",
+        "postcode": "10450",
+        "city": "Jastrebarsko"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.061082,
+          45.594892
+        ]
+      },
+      "properties": {
+        "street": "Velikogorička cesta",
+        "houseNumber": "43A",
+        "settlement": "Kravarsko",
+        "postcode": "10413",
+        "city": "Kravarsko"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          16.209409,
+          45.81102
+        ]
+      },
+      "properties": {
+        "street": "Ulica jabuka",
+        "houseNumber": "3",
+        "settlement": "Dugo Selo",
+        "postcode": "10370",
+        "city": "Dugo Selo"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.829558,
+          45.785457
+        ]
+      },
+      "properties": {
+        "street": "Zagrebačka ulica",
+        "houseNumber": "35",
+        "settlement": "Rakitje",
+        "postcode": "10437",
+        "city": "Bestovje"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          15.736208,
+          45.87923
+        ]
+      },
+      "properties": {
+        "street": "Ulica Zdravka Štoosa",
+        "houseNumber": "9",
+        "settlement": "Prigorje Brdovečko",
+        "postcode": "10291",
+        "city": "Prigorje Brdovečko"
+      }
+    }
+  ]
+}
