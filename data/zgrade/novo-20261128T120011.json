@@ -1,0 +1,3242 @@
+{
+  "from": "2026-11-25T12:00:11Z",
+  "to": "2026-11-28T12:00:11Z",
+  "count": 65,
+  "features": [
+    {
+      "id": "way/1584504260",
+      "lat": 45.73496016666667,
+      "lon": 16.065590166666667,
+      "obris": [
+        [
+          16.065497,
+          45.735017
+        ],
+        [
+          16.06549,
+          45.734859
+        ],
+        [
+          16.065681,
+          45.734855
+        ],
+        [
+          16.065687,
+          45.734999
+        ],
+        [
+          16.065689,
+          45.735014
+        ],
+        [
+          16.065497,
+          45.735017
+        ]
+      ],
+      "tags": {
+        "building": "roof",
+        "layer": "1"
+      },
+      "zupanija": "Zagrebačka županija",
+      "validFrom": "2026-11-25T13:21:53Z",
+      "changeset": 192450449,
+      "osmUser": "Badojo",
+      "nearestStreet": "Ulica Rudolfa Fizira",
+      "nearestStreetDist": 49
+    },
+    {
+      "id": "way/1584504261",
+      "lat": 45.734940599999995,
+      "lon": 16.0657098,
+      "obris": [
+        [
+          16.065687,
+          45.734999
+        ],
+        [
+          16.065681,
+          45.734855
+        ],
+        [
+          16.065744,
+          45.734853
+        ],
+        [
+          16.06575,
+          45.734997
+        ],
+        [
+          16.065687,
+          45.734999
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Zagrebačka županija",
+      "validFrom": "2026-11-25T13:21:53Z",
+      "changeset": 192450449,
+      "osmUser": "Badojo",
+      "nearestStreet": "Ulica Rudolfa Fizira",
+      "nearestStreetDist": 47
+    },
+    {
+      "id": "way/1584578173",
+      "lat": 44.567827599999994,
+      "lon": 14.944155599999998,
+      "obris": [
+        [
+          14.944249,
+          44.567783
+        ],
+        [
+          14.944214,
+          44.567757
+        ],
+        [
+          14.944016,
+          44.567895
+        ],
+        [
+          14.94405,
+          44.56792
+        ],
+        [
+          14.944249,
+          44.567783
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Ličko-senjska županija",
+      "validFrom": "2026-11-25T17:45:58Z",
+      "changeset": 192461922,
+      "osmUser": "N7lo"
+    },
+    {
+      "id": "way/1584578217",
+      "lat": 44.571156200000004,
+      "lon": 14.935844,
+      "obris": [
+        [
+          14.935703,
+          44.571346
+        ],
+        [
+          14.936232,
+          44.571015
+        ],
+        [
+          14.936056,
+          44.570872
+        ],
+        [
+          14.935526,
+          44.571202
+        ],
+        [
+          14.935703,
+          44.571346
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Ličko-senjska županija",
+      "validFrom": "2026-11-25T17:45:58Z",
+      "changeset": 192461922,
+      "osmUser": "N7lo"
+    },
+    {
+      "id": "way/1584578220",
+      "lat": 44.5597266,
+      "lon": 14.923663600000001,
+      "obris": [
+        [
+          14.923605,
+          44.559735
+        ],
+        [
+          14.923688,
+          44.559777
+        ],
+        [
+          14.923751,
+          44.559714
+        ],
+        [
+          14.923669,
+          44.559672
+        ],
+        [
+          14.923605,
+          44.559735
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Ličko-senjska županija",
+      "validFrom": "2026-11-25T17:45:58Z",
+      "changeset": 192461922,
+      "osmUser": "N7lo"
+    },
+    {
+      "id": "way/1584578221",
+      "lat": 44.559547599999995,
+      "lon": 14.923458199999999,
+      "obris": [
+        [
+          14.923471,
+          44.559588
+        ],
+        [
+          14.923524,
+          44.559521
+        ],
+        [
+          14.923439,
+          44.559487
+        ],
+        [
+          14.923386,
+          44.559554
+        ],
+        [
+          14.923471,
+          44.559588
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Ličko-senjska županija",
+      "validFrom": "2026-11-25T17:45:58Z",
+      "changeset": 192461922,
+      "osmUser": "N7lo"
+    },
+    {
+      "id": "way/1584596928",
+      "lat": 46.30975655555555,
+      "lon": 16.33943166666667,
+      "obris": [
+        [
+          16.339375,
+          46.309941
+        ],
+        [
+          16.339395,
+          46.30989
+        ],
+        [
+          16.33941,
+          46.309893
+        ],
+        [
+          16.339469,
+          46.309755
+        ],
+        [
+          16.339441,
+          46.30975
+        ],
+        [
+          16.339417,
+          46.309745
+        ],
+        [
+          16.339379,
+          46.309841
+        ],
+        [
+          16.339359,
+          46.309838
+        ],
+        [
+          16.339355,
+          46.309848
+        ],
+        [
+          16.339321,
+          46.309842
+        ],
+        [
+          16.339361,
+          46.309731
+        ],
+        [
+          16.339415,
+          46.309586
+        ],
+        [
+          16.339477,
+          46.309493
+        ],
+        [
+          16.33953,
+          46.309504
+        ],
+        [
+          16.339573,
+          46.309513
+        ],
+        [
+          16.339647,
+          46.309548
+        ],
+        [
+          16.339471,
+          46.309959
+        ],
+        [
+          16.339375,
+          46.309941
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Varaždinska županija",
+      "validFrom": "2026-11-25T18:51:30Z",
+      "changeset": 192464763,
+      "osmUser": "Karlo Kostanjevec",
+      "dguAdresa": {
+        "street": "Trg bana Jelačića",
+        "houseNumber": "20C",
+        "settlement": "Varaždin",
+        "postcode": "42000",
+        "city": "Varaždin",
+        "lon": 16.339562,
+        "lat": 46.309674
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Trg bana Jelačića",
+          "houseNumber": "20C",
+          "settlement": "Varaždin",
+          "postcode": "42000",
+          "city": "Varaždin",
+          "lon": 16.339562,
+          "lat": 46.309674
+        }
+      ]
+    },
+    {
+      "id": "way/1584635199",
+      "lat": 45.686088,
+      "lon": 18.4209162,
+      "obris": [
+        [
+          18.42102,
+          45.686203
+        ],
+        [
+          18.421115,
+          45.686122
+        ],
+        [
+          18.420761,
+          45.685916
+        ],
+        [
+          18.420665,
+          45.685996
+        ],
+        [
+          18.42102,
+          45.686203
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Osječko-baranjska županija",
+      "validFrom": "2026-11-25T20:01:31Z",
+      "changeset": 192467697,
+      "osmUser": "Vulenator",
+      "nearestStreet": "Ulica Antuna Gustava Matoša",
+      "nearestStreetDist": 67
+    },
+    {
+      "id": "way/1584635200",
+      "lat": 45.687088200000005,
+      "lon": 18.4196416,
+      "obris": [
+        [
+          18.419623,
+          45.68719
+        ],
+        [
+          18.419823,
+          45.68703
+        ],
+        [
+          18.41967,
+          45.686936
+        ],
+        [
+          18.419469,
+          45.687095
+        ],
+        [
+          18.419623,
+          45.68719
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Osječko-baranjska županija",
+      "validFrom": "2026-11-25T20:01:31Z",
+      "changeset": 192467697,
+      "osmUser": "Vulenator",
+      "nearestStreet": "Ulica Antuna Gustava Matoša",
+      "nearestStreetDist": 216
+    },
+    {
+      "id": "way/1584664457",
+      "lat": 45.3600560909091,
+      "lon": 18.317493636363636,
+      "obris": [
+        [
+          18.317482,
+          45.360106
+        ],
+        [
+          18.317509,
+          45.360103
+        ],
+        [
+          18.317504,
+          45.36008
+        ],
+        [
+          18.317526,
+          45.360078
+        ],
+        [
+          18.317512,
+          45.360014
+        ],
+        [
+          18.317541,
+          45.360011
+        ],
+        [
+          18.317531,
+          45.359967
+        ],
+        [
+          18.317421,
+          45.359979
+        ],
+        [
+          18.317445,
+          45.360088
+        ],
+        [
+          18.317477,
+          45.360085
+        ],
+        [
+          18.317482,
+          45.360106
+        ]
+      ],
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "denomination": "roman_catholic",
+        "name": "Sv. Martin",
+        "religion": "christian"
+      },
+      "zupanija": "Osječko-baranjska županija",
+      "validFrom": "2026-11-25T21:04:11Z",
+      "changeset": 192470002,
+      "osmUser": "rokeg",
+      "dguAdresa": {
+        "street": "K. Tomislava",
+        "houseNumber": "15",
+        "settlement": "Preslatinci",
+        "postcode": "31418",
+        "city": "Drenje",
+        "lon": 18.317486,
+        "lat": 45.36003
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "K. Tomislava",
+          "houseNumber": "15",
+          "settlement": "Preslatinci",
+          "postcode": "31418",
+          "city": "Drenje",
+          "lon": 18.317486,
+          "lat": 45.36003
+        }
+      ]
+    },
+    {
+      "id": "way/1584847043",
+      "lat": 45.1460254,
+      "lon": 18.059464600000002,
+      "obris": [
+        [
+          18.059326,
+          45.146112
+        ],
+        [
+          18.05965,
+          45.146128
+        ],
+        [
+          18.059672,
+          45.145895
+        ],
+        [
+          18.059349,
+          45.14588
+        ],
+        [
+          18.059326,
+          45.146112
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Brodsko-posavska županija",
+      "validFrom": "2026-11-26T10:01:12Z",
+      "changeset": 192488263,
+      "osmUser": "Vulenator",
+      "nearestStreet": "Lučka ulica",
+      "nearestStreetDist": 317
+    },
+    {
+      "id": "way/1584935626",
+      "lat": 46.365296,
+      "lon": 16.1824145,
+      "obris": [
+        [
+          16.182314,
+          46.365355
+        ],
+        [
+          16.18259,
+          46.365355
+        ],
+        [
+          16.182552,
+          46.365211
+        ],
+        [
+          16.182392,
+          46.365215
+        ],
+        [
+          16.182325,
+          46.365285
+        ],
+        [
+          16.182314,
+          46.365355
+        ]
+      ],
+      "tags": {
+        "building": "house",
+        "building:levels": "2"
+      },
+      "zupanija": "Varaždinska županija",
+      "validFrom": "2026-11-26T16:10:42Z",
+      "changeset": 192502395,
+      "osmUser": "Jan Kerežia",
+      "dguAdresa": {
+        "street": "Zavrtna ulica",
+        "houseNumber": "22",
+        "settlement": "Strmec Podravski",
+        "postcode": "42206",
+        "city": "Petrijanec",
+        "lon": 16.182484,
+        "lat": 46.365288
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Zavrtna ulica",
+          "houseNumber": "22",
+          "settlement": "Strmec Podravski",
+          "postcode": "42206",
+          "city": "Petrijanec",
+          "lon": 16.182484,
+          "lat": 46.365288
+        }
+      ]
+    },
+    {
+      "id": "way/1584935627",
+      "lat": 46.3655654,
+      "lon": 16.181884,
+      "obris": [
+        [
+          16.181831,
+          46.365611
+        ],
+        [
+          16.181965,
+          46.365609
+        ],
+        [
+          16.181962,
+          46.365502
+        ],
+        [
+          16.181831,
+          46.365494
+        ],
+        [
+          16.181831,
+          46.365611
+        ]
+      ],
+      "tags": {
+        "building": "house"
+      },
+      "zupanija": "Varaždinska županija",
+      "validFrom": "2026-11-26T16:10:42Z",
+      "changeset": 192502395,
+      "osmUser": "Jan Kerežia",
+      "dguAdresa": {
+        "street": "Zavrtna ulica",
+        "houseNumber": "23",
+        "settlement": "Strmec Podravski",
+        "postcode": "42206",
+        "city": "Petrijanec",
+        "lon": 16.181897,
+        "lat": 46.36556
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Zavrtna ulica",
+          "houseNumber": "23",
+          "settlement": "Strmec Podravski",
+          "postcode": "42206",
+          "city": "Petrijanec",
+          "lon": 16.181897,
+          "lat": 46.36556
+        }
+      ]
+    },
+    {
+      "id": "way/1584935628",
+      "lat": 46.36532414285715,
+      "lon": 16.181649857142858,
+      "obris": [
+        [
+          16.181522,
+          46.365365
+        ],
+        [
+          16.18152,
+          46.365315
+        ],
+        [
+          16.181641,
+          46.36532
+        ],
+        [
+          16.181652,
+          46.365251
+        ],
+        [
+          16.181856,
+          46.365264
+        ],
+        [
+          16.181836,
+          46.365389
+        ],
+        [
+          16.181522,
+          46.365365
+        ]
+      ],
+      "tags": {
+        "building": "house"
+      },
+      "zupanija": "Varaždinska županija",
+      "validFrom": "2026-11-26T16:10:42Z",
+      "changeset": 192502395,
+      "osmUser": "Jan Kerežia",
+      "dguAdresa": {
+        "street": "Vidovićeva ulica",
+        "houseNumber": "11",
+        "settlement": "Strmec Podravski",
+        "postcode": "42206",
+        "city": "Petrijanec",
+        "lon": 16.181743,
+        "lat": 46.36533
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Vidovićeva ulica",
+          "houseNumber": "11",
+          "settlement": "Strmec Podravski",
+          "postcode": "42206",
+          "city": "Petrijanec",
+          "lon": 16.181743,
+          "lat": 46.36533
+        }
+      ]
+    },
+    {
+      "id": "way/1584935629",
+      "lat": 46.3650268,
+      "lon": 16.1820192,
+      "obris": [
+        [
+          16.181997,
+          46.365091
+        ],
+        [
+          16.182075,
+          46.365085
+        ],
+        [
+          16.182051,
+          46.364935
+        ],
+        [
+          16.181976,
+          46.364932
+        ],
+        [
+          16.181997,
+          46.365091
+        ]
+      ],
+      "tags": {
+        "building": "house"
+      },
+      "zupanija": "Varaždinska županija",
+      "validFrom": "2026-11-26T16:10:42Z",
+      "changeset": 192502395,
+      "osmUser": "Jan Kerežia",
+      "dguAdresa": {
+        "street": "Vidovićeva ulica",
+        "houseNumber": "16",
+        "settlement": "Strmec Podravski",
+        "postcode": "42206",
+        "city": "Petrijanec",
+        "lon": 16.182027,
+        "lat": 46.365015
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Vidovićeva ulica",
+          "houseNumber": "16",
+          "settlement": "Strmec Podravski",
+          "postcode": "42206",
+          "city": "Petrijanec",
+          "lon": 16.182027,
+          "lat": 46.365015
+        }
+      ]
+    },
+    {
+      "id": "way/1584935630",
+      "lat": 46.3648678,
+      "lon": 16.1821354,
+      "obris": [
+        [
+          16.182019,
+          46.364893
+        ],
+        [
+          16.182027,
+          46.364834
+        ],
+        [
+          16.182306,
+          46.364826
+        ],
+        [
+          16.182306,
+          46.364893
+        ],
+        [
+          16.182019,
+          46.364893
+        ]
+      ],
+      "tags": {
+        "building": "house"
+      },
+      "zupanija": "Varaždinska županija",
+      "validFrom": "2026-11-26T16:10:42Z",
+      "changeset": 192502395,
+      "osmUser": "Jan Kerežia",
+      "dguAdresa": {
+        "street": "Vidovićeva ulica",
+        "houseNumber": "14",
+        "settlement": "Strmec Podravski",
+        "postcode": "42206",
+        "city": "Petrijanec",
+        "lon": 16.182161,
+        "lat": 46.364865
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Vidovićeva ulica",
+          "houseNumber": "14",
+          "settlement": "Strmec Podravski",
+          "postcode": "42206",
+          "city": "Petrijanec",
+          "lon": 16.182161,
+          "lat": 46.364865
+        }
+      ]
+    },
+    {
+      "id": "way/1584935631",
+      "lat": 46.364794800000006,
+      "lon": 16.1817658,
+      "obris": [
+        [
+          16.181708,
+          46.364832
+        ],
+        [
+          16.181855,
+          46.364832
+        ],
+        [
+          16.181855,
+          46.364736
+        ],
+        [
+          16.181703,
+          46.364742
+        ],
+        [
+          16.181708,
+          46.364832
+        ]
+      ],
+      "tags": {
+        "building": "house"
+      },
+      "zupanija": "Varaždinska županija",
+      "validFrom": "2026-11-26T16:10:42Z",
+      "changeset": 192502395,
+      "osmUser": "Jan Kerežia",
+      "dguAdresa": {
+        "street": "Vidovićeva ulica",
+        "houseNumber": "7",
+        "settlement": "Strmec Podravski",
+        "postcode": "42206",
+        "city": "Petrijanec",
+        "lon": 16.181776,
+        "lat": 46.364794
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Vidovićeva ulica",
+          "houseNumber": "7",
+          "settlement": "Strmec Podravski",
+          "postcode": "42206",
+          "city": "Petrijanec",
+          "lon": 16.181776,
+          "lat": 46.364794
+        }
+      ]
+    },
+    {
+      "id": "way/1584935632",
+      "lat": 46.364467000000005,
+      "lon": 16.1817496,
+      "obris": [
+        [
+          16.181705,
+          46.364508
+        ],
+        [
+          16.181684,
+          46.364408
+        ],
+        [
+          16.181825,
+          46.364404
+        ],
+        [
+          16.181829,
+          46.364507
+        ],
+        [
+          16.181705,
+          46.364508
+        ]
+      ],
+      "tags": {
+        "building": "house"
+      },
+      "zupanija": "Varaždinska županija",
+      "validFrom": "2026-11-26T16:10:42Z",
+      "changeset": 192502395,
+      "osmUser": "Jan Kerežia",
+      "dguAdresa": {
+        "street": "Vidovićeva ulica",
+        "houseNumber": "3A",
+        "settlement": "Strmec Podravski",
+        "postcode": "42206",
+        "city": "Petrijanec",
+        "lon": 16.181763,
+        "lat": 46.364459
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Vidovićeva ulica",
+          "houseNumber": "3A",
+          "settlement": "Strmec Podravski",
+          "postcode": "42206",
+          "city": "Petrijanec",
+          "lon": 16.181763,
+          "lat": 46.364459
+        }
+      ]
+    },
+    {
+      "id": "way/1584935633",
+      "lat": 46.3651192,
+      "lon": 16.182275999999998,
+      "obris": [
+        [
+          16.182247,
+          46.365156
+        ],
+        [
+          16.182247,
+          46.365063
+        ],
+        [
+          16.182315,
+          46.365066
+        ],
+        [
+          16.182324,
+          46.365155
+        ],
+        [
+          16.182247,
+          46.365156
+        ]
+      ],
+      "tags": {
+        "building": "garage"
+      },
+      "zupanija": "Varaždinska županija",
+      "validFrom": "2026-11-26T16:10:42Z",
+      "changeset": 192502395,
+      "osmUser": "Jan Kerežia",
+      "nearestStreet": "Ulica braće Radić",
+      "nearestStreetDist": 212
+    },
+    {
+      "id": "way/1584935634",
+      "lat": 46.364636,
+      "lon": 16.181724199999998,
+      "obris": [
+        [
+          16.181673,
+          46.36466
+        ],
+        [
+          16.181666,
+          46.364608
+        ],
+        [
+          16.181806,
+          46.364595
+        ],
+        [
+          16.181803,
+          46.364657
+        ],
+        [
+          16.181673,
+          46.36466
+        ]
+      ],
+      "tags": {
+        "building": "garage"
+      },
+      "zupanija": "Varaždinska županija",
+      "validFrom": "2026-11-26T16:10:42Z",
+      "changeset": 192502395,
+      "osmUser": "Jan Kerežia",
+      "dguAdresa": {
+        "street": "Vidovićeva ulica",
+        "houseNumber": "5",
+        "settlement": "Strmec Podravski",
+        "postcode": "42206",
+        "city": "Petrijanec",
+        "lon": 16.181745,
+        "lat": 46.364622
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Vidovićeva ulica",
+          "houseNumber": "5",
+          "settlement": "Strmec Podravski",
+          "postcode": "42206",
+          "city": "Petrijanec",
+          "lon": 16.181745,
+          "lat": 46.364622
+        }
+      ]
+    },
+    {
+      "id": "way/1584935635",
+      "lat": 46.364482800000005,
+      "lon": 16.1814286,
+      "obris": [
+        [
+          16.181386,
+          46.364521
+        ],
+        [
+          16.181367,
+          46.364436
+        ],
+        [
+          16.181494,
+          46.364424
+        ],
+        [
+          16.18151,
+          46.364512
+        ],
+        [
+          16.181386,
+          46.364521
+        ]
+      ],
+      "tags": {
+        "building": "house"
+      },
+      "zupanija": "Varaždinska županija",
+      "validFrom": "2026-11-26T16:10:42Z",
+      "changeset": 192502395,
+      "osmUser": "Jan Kerežia",
+      "dguAdresa": {
+        "street": "Vidovićeva ulica",
+        "houseNumber": "3/1",
+        "settlement": "Strmec Podravski",
+        "postcode": "42206",
+        "city": "Petrijanec",
+        "lon": 16.181433,
+        "lat": 46.364482
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Vidovićeva ulica",
+          "houseNumber": "3/1",
+          "settlement": "Strmec Podravski",
+          "postcode": "42206",
+          "city": "Petrijanec",
+          "lon": 16.181433,
+          "lat": 46.364482
+        }
+      ]
+    },
+    {
+      "id": "way/1584942608",
+      "lat": 46.364167800000004,
+      "lon": 16.188163199999998,
+      "obris": [
+        [
+          16.188133,
+          46.364225
+        ],
+        [
+          16.188101,
+          46.364102
+        ],
+        [
+          16.188206,
+          46.364076
+        ],
+        [
+          16.188243,
+          46.364211
+        ],
+        [
+          16.188133,
+          46.364225
+        ]
+      ],
+      "tags": {
+        "building": "house"
+      },
+      "zupanija": "Varaždinska županija",
+      "validFrom": "2026-11-26T16:26:38Z",
+      "changeset": 192503024,
+      "osmUser": "Jan Kerežia",
+      "dguAdresa": {
+        "street": "Podravska ulica",
+        "houseNumber": "36",
+        "settlement": "Strmec Podravski",
+        "postcode": "42206",
+        "city": "Petrijanec",
+        "lon": 16.188172,
+        "lat": 46.364155
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Podravska ulica",
+          "houseNumber": "36",
+          "settlement": "Strmec Podravski",
+          "postcode": "42206",
+          "city": "Petrijanec",
+          "lon": 16.188172,
+          "lat": 46.364155
+        }
+      ]
+    },
+    {
+      "id": "way/1584942610",
+      "lat": 46.363886,
+      "lon": 16.187125,
+      "obris": [
+        [
+          16.187048,
+          46.363902
+        ],
+        [
+          16.18708,
+          46.363832
+        ],
+        [
+          16.187243,
+          46.363855
+        ],
+        [
+          16.187206,
+          46.363939
+        ],
+        [
+          16.187048,
+          46.363902
+        ]
+      ],
+      "tags": {
+        "building": "house"
+      },
+      "zupanija": "Varaždinska županija",
+      "validFrom": "2026-11-26T16:26:38Z",
+      "changeset": 192503024,
+      "osmUser": "Jan Kerežia",
+      "nearestStreet": "Podravska",
+      "nearestStreetDist": 56
+    },
+    {
+      "id": "way/1584942611",
+      "lat": 46.364,
+      "lon": 16.18631,
+      "obris": [
+        [
+          16.186287,
+          46.364048
+        ],
+        [
+          16.186263,
+          46.363933
+        ],
+        [
+          16.186348,
+          46.363928
+        ],
+        [
+          16.186365,
+          46.364043
+        ],
+        [
+          16.186287,
+          46.364048
+        ]
+      ],
+      "tags": {
+        "building": "garage"
+      },
+      "zupanija": "Varaždinska županija",
+      "validFrom": "2026-11-26T16:26:38Z",
+      "changeset": 192503024,
+      "osmUser": "Jan Kerežia",
+      "nearestStreet": "Podravska",
+      "nearestStreetDist": 13
+    },
+    {
+      "id": "way/1584942612",
+      "lat": 46.363434999999996,
+      "lon": 16.1868828,
+      "obris": [
+        [
+          16.186808,
+          46.363459
+        ],
+        [
+          16.186869,
+          46.363355
+        ],
+        [
+          16.186999,
+          46.363395
+        ],
+        [
+          16.18693,
+          46.363507
+        ],
+        [
+          16.186808,
+          46.363459
+        ]
+      ],
+      "tags": {
+        "building": "house"
+      },
+      "zupanija": "Varaždinska županija",
+      "validFrom": "2026-11-26T16:26:38Z",
+      "changeset": 192503024,
+      "osmUser": "Jan Kerežia",
+      "dguAdresa": {
+        "street": "Podravska ulica",
+        "houseNumber": "30",
+        "settlement": "Strmec Podravski",
+        "postcode": "42206",
+        "city": "Petrijanec",
+        "lon": 16.186911,
+        "lat": 46.363433
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Podravska ulica",
+          "houseNumber": "30",
+          "settlement": "Strmec Podravski",
+          "postcode": "42206",
+          "city": "Petrijanec",
+          "lon": 16.186911,
+          "lat": 46.363433
+        }
+      ]
+    },
+    {
+      "id": "way/1584944191",
+      "lat": 45.485454,
+      "lon": 16.365305999999997,
+      "obris": [
+        [
+          16.365298,
+          45.485414
+        ],
+        [
+          16.365379,
+          45.485454
+        ],
+        [
+          16.365318,
+          45.485514
+        ],
+        [
+          16.365237,
+          45.485474
+        ],
+        [
+          16.365298,
+          45.485414
+        ]
+      ],
+      "tags": {
+        "building": "yes",
+        "roof:shape": "gabled"
+      },
+      "zupanija": "Sisačko-moslavačka županija",
+      "validFrom": "2026-11-26T16:34:44Z",
+      "changeset": 192503300,
+      "osmUser": "DominikNew",
+      "nearestStreet": "Ulica 1. svibnja",
+      "nearestStreetDist": 13
+    },
+    {
+      "id": "way/1584944200",
+      "lat": 45.485236,
+      "lon": 16.3666682,
+      "obris": [
+        [
+          16.366598,
+          45.485172
+        ],
+        [
+          16.366689,
+          45.485353
+        ],
+        [
+          16.366773,
+          45.485332
+        ],
+        [
+          16.366683,
+          45.485151
+        ],
+        [
+          16.366598,
+          45.485172
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Sisačko-moslavačka županija",
+      "validFrom": "2026-11-26T16:34:44Z",
+      "changeset": 192503300,
+      "osmUser": "DominikNew",
+      "dguAdresa": {
+        "street": "Ulica 1. svibnja",
+        "houseNumber": "4",
+        "settlement": "Sisak",
+        "postcode": "44000",
+        "city": "Sisak",
+        "lon": 16.36665,
+        "lat": 45.485175
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Ulica 1. svibnja",
+          "houseNumber": "4",
+          "settlement": "Sisak",
+          "postcode": "44000",
+          "city": "Sisak",
+          "lon": 16.36665,
+          "lat": 45.485175
+        }
+      ]
+    },
+    {
+      "id": "way/1584944201",
+      "lat": 45.4849326,
+      "lon": 16.3660608,
+      "obris": [
+        [
+          16.366022,
+          45.48495
+        ],
+        [
+          16.366067,
+          45.484888
+        ],
+        [
+          16.366119,
+          45.484906
+        ],
+        [
+          16.366074,
+          45.484969
+        ],
+        [
+          16.366022,
+          45.48495
+        ]
+      ],
+      "tags": {
+        "building": "yes",
+        "roof:shape": "gabled"
+      },
+      "zupanija": "Sisačko-moslavačka županija",
+      "validFrom": "2026-11-26T16:34:44Z",
+      "changeset": 192503300,
+      "osmUser": "DominikNew",
+      "nearestStreet": "Ulica 1. svibnja",
+      "nearestStreetDist": 28
+    },
+    {
+      "id": "way/1584944202",
+      "lat": 45.48483228571428,
+      "lon": 16.36588371428571,
+      "obris": [
+        [
+          16.365962,
+          45.484828
+        ],
+        [
+          16.365836,
+          45.484774
+        ],
+        [
+          16.365784,
+          45.484833
+        ],
+        [
+          16.365847,
+          45.48486
+        ],
+        [
+          16.365866,
+          45.484838
+        ],
+        [
+          16.365929,
+          45.484865
+        ],
+        [
+          16.365962,
+          45.484828
+        ]
+      ],
+      "tags": {
+        "building": "yes",
+        "roof:shape": "flat"
+      },
+      "zupanija": "Sisačko-moslavačka županija",
+      "validFrom": "2026-11-26T16:34:44Z",
+      "changeset": 192503300,
+      "osmUser": "DominikNew",
+      "nearestStreet": "Ulica 1. svibnja",
+      "nearestStreetDist": 46
+    },
+    {
+      "id": "way/1584944203",
+      "lat": 45.4849194,
+      "lon": 16.3658972,
+      "obris": [
+        [
+          16.365871,
+          45.484893
+        ],
+        [
+          16.36596,
+          45.484933
+        ],
+        [
+          16.365937,
+          45.484959
+        ],
+        [
+          16.365847,
+          45.484919
+        ],
+        [
+          16.365871,
+          45.484893
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Sisačko-moslavačka županija",
+      "validFrom": "2026-11-26T16:34:44Z",
+      "changeset": 192503300,
+      "osmUser": "DominikNew",
+      "nearestStreet": "Ulica 1. svibnja",
+      "nearestStreetDist": 39
+    },
+    {
+      "id": "way/1585022726",
+      "lat": 45.408829555555556,
+      "lon": 18.281915555555557,
+      "obris": [
+        [
+          18.281918,
+          45.40887
+        ],
+        [
+          18.281956,
+          45.408862
+        ],
+        [
+          18.281944,
+          45.408836
+        ],
+        [
+          18.281964,
+          45.408831
+        ],
+        [
+          18.28192,
+          45.408738
+        ],
+        [
+          18.281834,
+          45.408758
+        ],
+        [
+          18.281879,
+          45.408854
+        ],
+        [
+          18.281907,
+          45.408847
+        ],
+        [
+          18.281918,
+          45.40887
+        ]
+      ],
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "name": "Sv. Andrija apostol",
+        "religion": "christian"
+      },
+      "zupanija": "Osječko-baranjska županija",
+      "validFrom": "2026-11-26T20:08:32Z",
+      "changeset": 192511195,
+      "osmUser": "rokeg",
+      "dguAdresa": {
+        "street": "Vladimira Nazora",
+        "houseNumber": "41A",
+        "settlement": "Paljevina",
+        "postcode": "31423",
+        "city": "Bračevci",
+        "lon": 18.281911,
+        "lat": 45.408797
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Vladimira Nazora",
+          "houseNumber": "41A",
+          "settlement": "Paljevina",
+          "postcode": "31423",
+          "city": "Bračevci",
+          "lon": 18.281911,
+          "lat": 45.408797
+        }
+      ]
+    },
+    {
+      "id": "way/1585024300",
+      "lat": 45.42780900000001,
+      "lon": 18.281198200000002,
+      "obris": [
+        [
+          18.281209,
+          45.427827
+        ],
+        [
+          18.281228,
+          45.427795
+        ],
+        [
+          18.281182,
+          45.427782
+        ],
+        [
+          18.281163,
+          45.427814
+        ],
+        [
+          18.281209,
+          45.427827
+        ]
+      ],
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "chapel",
+        "religion": "christian"
+      },
+      "zupanija": "Osječko-baranjska županija",
+      "validFrom": "2026-11-26T20:18:00Z",
+      "changeset": 192511573,
+      "osmUser": "rokeg",
+      "nearestStreet": "Đakovačka ulica",
+      "nearestStreetDist": 126
+    },
+    {
+      "id": "way/1585053039",
+      "lat": 46.30285144444444,
+      "lon": 16.32707988888889,
+      "obris": [
+        [
+          16.327368,
+          46.303157
+        ],
+        [
+          16.327609,
+          46.302859
+        ],
+        [
+          16.327008,
+          46.302627
+        ],
+        [
+          16.326984,
+          46.302656
+        ],
+        [
+          16.326952,
+          46.302645
+        ],
+        [
+          16.326889,
+          46.302723
+        ],
+        [
+          16.326735,
+          46.302905
+        ],
+        [
+          16.326806,
+          46.302934
+        ],
+        [
+          16.327368,
+          46.303157
+        ]
+      ],
+      "tags": {
+        "addr:housenumber": "1/7",
+        "addr:street": "Ulica Ivana Meštrovića",
+        "building": "hospital",
+        "name": "Centralni operacijski blok",
+        "name:en": "central operating block",
+        "ref:HR:kucni_broj": "2178955543",
+        "short_name": "COB",
+        "start_date": "2026-06-16"
+      },
+      "zupanija": "Varaždinska županija",
+      "validFrom": "2026-11-26T21:08:13Z",
+      "changeset": 192513092,
+      "osmUser": "Vulenator"
+    },
+    {
+      "id": "way/1585054763",
+      "lat": 45.1551484,
+      "lon": 18.025349799999997,
+      "obris": [
+        [
+          18.025315,
+          45.155162
+        ],
+        [
+          18.0254,
+          45.155161
+        ],
+        [
+          18.025399,
+          45.155128
+        ],
+        [
+          18.02532,
+          45.155129
+        ],
+        [
+          18.025315,
+          45.155162
+        ]
+      ],
+      "tags": {
+        "building": "hospital"
+      },
+      "zupanija": "Brodsko-posavska županija",
+      "validFrom": "2026-11-26T21:22:59Z",
+      "changeset": 192513456,
+      "osmUser": "Vulenator",
+      "nearestStreet": "Ulica Matije Antuna Reljkovića",
+      "nearestStreetDist": 67
+    },
+    {
+      "id": "way/1585066603",
+      "lat": 42.650179076923074,
+      "lon": 18.078567538461535,
+      "obris": [
+        [
+          18.078554,
+          42.650595
+        ],
+        [
+          18.078788,
+          42.650593
+        ],
+        [
+          18.078783,
+          42.650292
+        ],
+        [
+          18.078678,
+          42.650293
+        ],
+        [
+          18.078674,
+          42.649997
+        ],
+        [
+          18.078576,
+          42.649997
+        ],
+        [
+          18.078571,
+          42.649679
+        ],
+        [
+          18.07836,
+          42.649681
+        ],
+        [
+          18.078365,
+          42.649996
+        ],
+        [
+          18.07846,
+          42.649995
+        ],
+        [
+          18.078466,
+          42.650308
+        ],
+        [
+          18.078549,
+          42.650307
+        ],
+        [
+          18.078554,
+          42.650595
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Dubrovačko-neretvanska županija",
+      "validFrom": "2026-11-26T21:36:50Z",
+      "changeset": 192513830,
+      "osmUser": "Vulenator",
+      "dguAdresa": {
+        "street": "Dr. Ante Šercera",
+        "houseNumber": "7",
+        "settlement": "Dubrovnik",
+        "postcode": "20000",
+        "city": "Dubrovnik",
+        "lon": 18.078601,
+        "lat": 42.650074
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Dr. Ante Šercera",
+          "houseNumber": "7",
+          "settlement": "Dubrovnik",
+          "postcode": "20000",
+          "city": "Dubrovnik",
+          "lon": 18.078601,
+          "lat": 42.650074
+        }
+      ]
+    },
+    {
+      "id": "way/1585096205",
+      "lat": 45.4407146,
+      "lon": 18.247036,
+      "obris": [
+        [
+          18.24701,
+          45.440764
+        ],
+        [
+          18.247115,
+          45.440745
+        ],
+        [
+          18.247075,
+          45.44064
+        ],
+        [
+          18.24697,
+          45.44066
+        ],
+        [
+          18.24701,
+          45.440764
+        ]
+      ],
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "name": "Sv. Ivan Krstitelj",
+        "religion": "christian"
+      },
+      "zupanija": "Osječko-baranjska županija",
+      "validFrom": "2026-11-26T22:21:18Z",
+      "changeset": 192514980,
+      "osmUser": "rokeg",
+      "dguAdresa": {
+        "street": "Braće Radića",
+        "houseNumber": "55A",
+        "settlement": "Razbojište",
+        "postcode": "31433",
+        "city": "Podgorač",
+        "lon": 18.247053,
+        "lat": 45.440671
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Braće Radića",
+          "houseNumber": "55A",
+          "settlement": "Razbojište",
+          "postcode": "31433",
+          "city": "Podgorač",
+          "lon": 18.247053,
+          "lat": 45.440671
+        }
+      ]
+    },
+    {
+      "id": "way/1585097293",
+      "lat": 45.457625400000005,
+      "lon": 18.2156384,
+      "obris": [
+        [
+          18.215675,
+          45.457635
+        ],
+        [
+          18.215608,
+          45.457654
+        ],
+        [
+          18.215583,
+          45.457611
+        ],
+        [
+          18.215651,
+          45.457592
+        ],
+        [
+          18.215675,
+          45.457635
+        ]
+      ],
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "chapel",
+        "religion": "christian"
+      },
+      "zupanija": "Osječko-baranjska županija",
+      "validFrom": "2026-11-26T22:31:30Z",
+      "changeset": 192515206,
+      "osmUser": "rokeg",
+      "nearestStreet": "Ulica Hinka Juhna",
+      "nearestStreetDist": 164
+    },
+    {
+      "id": "way/1585534836",
+      "lat": 45.43032909090909,
+      "lon": 18.199242181818185,
+      "obris": [
+        [
+          18.199204,
+          45.430348
+        ],
+        [
+          18.199214,
+          45.430368
+        ],
+        [
+          18.199331,
+          45.430338
+        ],
+        [
+          18.199352,
+          45.430314
+        ],
+        [
+          18.199336,
+          45.430287
+        ],
+        [
+          18.199302,
+          45.430283
+        ],
+        [
+          18.199187,
+          45.430312
+        ],
+        [
+          18.199196,
+          45.430329
+        ],
+        [
+          18.199164,
+          45.430337
+        ],
+        [
+          18.199174,
+          45.430356
+        ],
+        [
+          18.199204,
+          45.430348
+        ]
+      ],
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "name": "Sv. Josip Radnik",
+        "religion": "christian"
+      },
+      "zupanija": "Osječko-baranjska županija",
+      "validFrom": "2026-11-27T16:22:04Z",
+      "changeset": 192548815,
+      "osmUser": "rokeg",
+      "dguAdresa": {
+        "street": "Marka Marulića",
+        "houseNumber": "39B",
+        "settlement": "Ostrošinci",
+        "postcode": "31433",
+        "city": "Podgorač",
+        "lon": 18.199271,
+        "lat": 45.430333
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Marka Marulića",
+          "houseNumber": "39B",
+          "settlement": "Ostrošinci",
+          "postcode": "31433",
+          "city": "Podgorač",
+          "lon": 18.199271,
+          "lat": 45.430333
+        }
+      ]
+    },
+    {
+      "id": "way/1585554179",
+      "lat": 45.809883199999994,
+      "lon": 15.8161126,
+      "obris": [
+        [
+          15.816103,
+          45.809892
+        ],
+        [
+          15.816095,
+          45.809883
+        ],
+        [
+          15.816127,
+          45.80987
+        ],
+        [
+          15.816135,
+          45.809879
+        ],
+        [
+          15.816103,
+          45.809892
+        ]
+      ],
+      "tags": {
+        "amenity": "shelter",
+        "building": "yes",
+        "shelter_type": "public_transport"
+      },
+      "zupanija": "Zagrebačka županija",
+      "validFrom": "2026-11-27T17:18:05Z",
+      "changeset": 192551286,
+      "osmUser": "Aranc",
+      "nearestStreet": "Pružna ulica - Stara cesta",
+      "nearestStreetDist": 7
+    },
+    {
+      "id": "way/1585572906",
+      "lat": 45.51234111111111,
+      "lon": 18.24202411111111,
+      "obris": [
+        [
+          18.241917,
+          45.512328
+        ],
+        [
+          18.242047,
+          45.512305
+        ],
+        [
+          18.242055,
+          45.512327
+        ],
+        [
+          18.242096,
+          45.51232
+        ],
+        [
+          18.242105,
+          45.512342
+        ],
+        [
+          18.242064,
+          45.51235
+        ],
+        [
+          18.242073,
+          45.512373
+        ],
+        [
+          18.241943,
+          45.512397
+        ],
+        [
+          18.241917,
+          45.512328
+        ]
+      ],
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "chapel",
+        "name": "Kapela Bezgrešnog začeća Blažene Djevice Marije",
+        "religion": "christian"
+      },
+      "zupanija": "Osječko-baranjska županija",
+      "validFrom": "2026-11-27T19:00:48Z",
+      "changeset": 192554704,
+      "osmUser": "rokeg",
+      "nearestStreet": "Ulica kralja Zvonimira",
+      "nearestStreetDist": 417
+    },
+    {
+      "id": "way/1585575471",
+      "lat": 45.44903,
+      "lon": 18.170586909090908,
+      "obris": [
+        [
+          18.170576,
+          45.449093
+        ],
+        [
+          18.170599,
+          45.449104
+        ],
+        [
+          18.170635,
+          45.449098
+        ],
+        [
+          18.170642,
+          45.44908
+        ],
+        [
+          18.170606,
+          45.448977
+        ],
+        [
+          18.170585,
+          45.44898
+        ],
+        [
+          18.170579,
+          45.448964
+        ],
+        [
+          18.170556,
+          45.448968
+        ],
+        [
+          18.170562,
+          45.448985
+        ],
+        [
+          18.17054,
+          45.448988
+        ],
+        [
+          18.170576,
+          45.449093
+        ]
+      ],
+      "tags": {
+        "amenity": "place_of_worship",
+        "building": "church",
+        "name": "Sv. Ana",
+        "religion": "christian"
+      },
+      "zupanija": "Osječko-baranjska županija",
+      "validFrom": "2026-11-27T19:13:14Z",
+      "changeset": 192555048,
+      "osmUser": "rokeg",
+      "dguAdresa": {
+        "street": "Braće Radića",
+        "houseNumber": "34",
+        "settlement": "Kršinci",
+        "postcode": "31433",
+        "city": "Podgorač",
+        "lon": 18.170593,
+        "lat": 45.449043
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Braće Radića",
+          "houseNumber": "34",
+          "settlement": "Kršinci",
+          "postcode": "31433",
+          "city": "Podgorač",
+          "lon": 18.170593,
+          "lat": 45.449043
+        }
+      ]
+    },
+    {
+      "id": "way/1585589421",
+      "lat": 44.453514600000005,
+      "lon": 15.0672058,
+      "obris": [
+        [
+          15.06722,
+          44.453538
+        ],
+        [
+          15.067247,
+          44.453503
+        ],
+        [
+          15.067184,
+          44.453479
+        ],
+        [
+          15.067158,
+          44.453515
+        ],
+        [
+          15.06722,
+          44.453538
+        ]
+      ],
+      "tags": {
+        "building": "ruins"
+      },
+      "zupanija": "Zadarska županija",
+      "validFrom": "2026-11-27T21:15:09Z",
+      "changeset": 192558706,
+      "osmUser": "N7lo",
+      "nearestStreet": "Sveti Jure",
+      "nearestStreetDist": 38
+    },
+    {
+      "id": "way/1585589422",
+      "lat": 44.4533562,
+      "lon": 15.0668556,
+      "obris": [
+        [
+          15.066871,
+          44.453327
+        ],
+        [
+          15.066797,
+          44.453364
+        ],
+        [
+          15.066832,
+          44.4534
+        ],
+        [
+          15.066907,
+          44.453363
+        ],
+        [
+          15.066871,
+          44.453327
+        ]
+      ],
+      "tags": {
+        "building": "ruins"
+      },
+      "zupanija": "Zadarska županija",
+      "validFrom": "2026-11-27T21:15:09Z",
+      "changeset": 192558706,
+      "osmUser": "N7lo",
+      "nearestStreet": "Sveti Jure",
+      "nearestStreetDist": 29
+    },
+    {
+      "id": "way/1585589423",
+      "lat": 44.4535718,
+      "lon": 15.067185,
+      "obris": [
+        [
+          15.067201,
+          44.453593
+        ],
+        [
+          15.067213,
+          44.453547
+        ],
+        [
+          15.067161,
+          44.45354
+        ],
+        [
+          15.067149,
+          44.453586
+        ],
+        [
+          15.067201,
+          44.453593
+        ]
+      ],
+      "tags": {
+        "building": "ruins"
+      },
+      "zupanija": "Zadarska županija",
+      "validFrom": "2026-11-27T21:15:09Z",
+      "changeset": 192558706,
+      "osmUser": "N7lo",
+      "nearestStreet": "Sveti Jure",
+      "nearestStreetDist": 35
+    },
+    {
+      "id": "way/1585589427",
+      "lat": 44.4658288,
+      "lon": 14.9700378,
+      "obris": [
+        [
+          14.970022,
+          44.46586
+        ],
+        [
+          14.9701,
+          44.465818
+        ],
+        [
+          14.970062,
+          44.465782
+        ],
+        [
+          14.969983,
+          44.465824
+        ],
+        [
+          14.970022,
+          44.46586
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Zadarska županija",
+      "validFrom": "2026-11-27T21:15:09Z",
+      "changeset": 192558706,
+      "osmUser": "N7lo",
+      "nearestStreet": "D106",
+      "nearestStreetDist": 150
+    },
+    {
+      "id": "way/1585589428",
+      "lat": 44.46523,
+      "lon": 14.969148200000001,
+      "obris": [
+        [
+          14.969085,
+          44.465244
+        ],
+        [
+          14.969198,
+          44.46528
+        ],
+        [
+          14.969243,
+          44.465209
+        ],
+        [
+          14.96913,
+          44.465173
+        ],
+        [
+          14.969085,
+          44.465244
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Zadarska županija",
+      "validFrom": "2026-11-27T21:15:09Z",
+      "changeset": 192558706,
+      "osmUser": "N7lo",
+      "dguAdresa": {
+        "street": "Šimuni",
+        "houseNumber": "105A",
+        "settlement": "Šimuni",
+        "postcode": "23251",
+        "city": "Kolan",
+        "lon": 14.969192,
+        "lat": 44.465228
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Šimuni",
+          "houseNumber": "105A",
+          "settlement": "Šimuni",
+          "postcode": "23251",
+          "city": "Kolan",
+          "lon": 14.969192,
+          "lat": 44.465228
+        }
+      ]
+    },
+    {
+      "id": "way/1585589429",
+      "lat": 44.4653908,
+      "lon": 14.969138399999997,
+      "obris": [
+        [
+          14.969119,
+          44.465424
+        ],
+        [
+          14.969204,
+          44.465371
+        ],
+        [
+          14.969167,
+          44.465341
+        ],
+        [
+          14.969083,
+          44.465394
+        ],
+        [
+          14.969119,
+          44.465424
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Zadarska županija",
+      "validFrom": "2026-11-27T21:15:09Z",
+      "changeset": 192558706,
+      "osmUser": "N7lo",
+      "nearestStreet": "D106",
+      "nearestStreetDist": 69
+    },
+    {
+      "id": "way/1585589430",
+      "lat": 44.4656166,
+      "lon": 14.968831999999997,
+      "obris": [
+        [
+          14.968798,
+          44.465621
+        ],
+        [
+          14.968852,
+          44.465645
+        ],
+        [
+          14.968883,
+          44.46561
+        ],
+        [
+          14.968829,
+          44.465586
+        ],
+        [
+          14.968798,
+          44.465621
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Zadarska županija",
+      "validFrom": "2026-11-27T21:15:09Z",
+      "changeset": 192558706,
+      "osmUser": "N7lo",
+      "nearestStreet": "D106",
+      "nearestStreetDist": 68
+    },
+    {
+      "id": "way/1585589431",
+      "lat": 44.4655872,
+      "lon": 14.9690714,
+      "obris": [
+        [
+          14.969016,
+          44.465601
+        ],
+        [
+          14.96908,
+          44.465636
+        ],
+        [
+          14.969154,
+          44.465566
+        ],
+        [
+          14.969091,
+          44.465532
+        ],
+        [
+          14.969016,
+          44.465601
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Zadarska županija",
+      "validFrom": "2026-11-27T21:15:09Z",
+      "changeset": 192558706,
+      "osmUser": "N7lo",
+      "dguAdresa": {
+        "street": "Šimuni",
+        "houseNumber": "105",
+        "settlement": "Šimuni",
+        "postcode": "23251",
+        "city": "Kolan",
+        "lon": 14.969126,
+        "lat": 44.465583
+      },
+      "dguBrojJedinica": 2,
+      "dguTocke": [
+        {
+          "street": "Šimuni",
+          "houseNumber": "105",
+          "settlement": "Šimuni",
+          "postcode": "23251",
+          "city": "Kolan",
+          "lon": 14.969126,
+          "lat": 44.465583
+        },
+        {
+          "street": "Šimuni",
+          "houseNumber": "104",
+          "settlement": "Šimuni",
+          "postcode": "23251",
+          "city": "Kolan",
+          "lon": 14.969078,
+          "lat": 44.465627
+        }
+      ]
+    },
+    {
+      "id": "way/1585589432",
+      "lat": 44.4656574,
+      "lon": 14.9689964,
+      "obris": [
+        [
+          14.968941,
+          44.465672
+        ],
+        [
+          14.969004,
+          44.465706
+        ],
+        [
+          14.96908,
+          44.465636
+        ],
+        [
+          14.969016,
+          44.465601
+        ],
+        [
+          14.968941,
+          44.465672
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Zadarska županija",
+      "validFrom": "2026-11-27T21:15:09Z",
+      "changeset": 192558706,
+      "osmUser": "N7lo",
+      "dguAdresa": {
+        "street": "Šimuni",
+        "houseNumber": "103",
+        "settlement": "Šimuni",
+        "postcode": "23251",
+        "city": "Kolan",
+        "lon": 14.969027,
+        "lat": 44.465671
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Šimuni",
+          "houseNumber": "103",
+          "settlement": "Šimuni",
+          "postcode": "23251",
+          "city": "Kolan",
+          "lon": 14.969027,
+          "lat": 44.465671
+        }
+      ]
+    },
+    {
+      "id": "way/1585589439",
+      "lat": 44.4501898,
+      "lon": 15.015578000000001,
+      "obris": [
+        [
+          15.015564,
+          44.450242
+        ],
+        [
+          15.01566,
+          44.450141
+        ],
+        [
+          15.015599,
+          44.450112
+        ],
+        [
+          15.015503,
+          44.450212
+        ],
+        [
+          15.015564,
+          44.450242
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Zadarska županija",
+      "validFrom": "2026-11-27T21:15:09Z",
+      "changeset": 192558706,
+      "osmUser": "N7lo",
+      "nearestStreet": "D106",
+      "nearestStreetDist": 907
+    },
+    {
+      "id": "way/1585589452",
+      "lat": 44.428243599999995,
+      "lon": 15.0337692,
+      "obris": [
+        [
+          15.033808,
+          44.428228
+        ],
+        [
+          15.033771,
+          44.428209
+        ],
+        [
+          15.033711,
+          44.428267
+        ],
+        [
+          15.033748,
+          44.428286
+        ],
+        [
+          15.033808,
+          44.428228
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Zadarska županija",
+      "validFrom": "2026-11-27T21:15:09Z",
+      "changeset": 192558706,
+      "osmUser": "N7lo"
+    },
+    {
+      "id": "way/1585616950",
+      "lat": 45.81268239999999,
+      "lon": 15.986631800000001,
+      "obris": [
+        [
+          15.986551,
+          45.81266
+        ],
+        [
+          15.98676,
+          45.812667
+        ],
+        [
+          15.986749,
+          45.812717
+        ],
+        [
+          15.986548,
+          45.812708
+        ],
+        [
+          15.986551,
+          45.81266
+        ]
+      ],
+      "tags": {
+        "addr:housenumber": "19/3",
+        "addr:postcode": "10000",
+        "addr:street": "Martićeva ulica",
+        "building": "yes",
+        "ref:HR:kucni_broj": "22132945"
+      },
+      "zupanija": "Grad Zagreb",
+      "validFrom": "2026-11-27T23:42:51Z",
+      "changeset": 192562215,
+      "osmUser": "Janjko"
+    },
+    {
+      "id": "way/1585616951",
+      "lat": 45.81351323529412,
+      "lon": 15.986458588235294,
+      "obris": [
+        [
+          15.986321,
+          45.813639
+        ],
+        [
+          15.986327,
+          45.813499
+        ],
+        [
+          15.986365,
+          45.813498
+        ],
+        [
+          15.986366,
+          45.813481
+        ],
+        [
+          15.986391,
+          45.81348
+        ],
+        [
+          15.986416,
+          45.813482
+        ],
+        [
+          15.986418,
+          45.813448
+        ],
+        [
+          15.986407,
+          45.813447
+        ],
+        [
+          15.98641,
+          45.81339
+        ],
+        [
+          15.986578,
+          45.81339
+        ],
+        [
+          15.986569,
+          45.813487
+        ],
+        [
+          15.986619,
+          45.813488
+        ],
+        [
+          15.986617,
+          45.813536
+        ],
+        [
+          15.986648,
+          45.813539
+        ],
+        [
+          15.986649,
+          45.813645
+        ],
+        [
+          15.986374,
+          45.813637
+        ],
+        [
+          15.986321,
+          45.813639
+        ]
+      ],
+      "tags": {
+        "addr:housenumber": "64",
+        "addr:street": "Vlaška ulica",
+        "building": "apartments",
+        "building:levels": "6",
+        "ref:HR:kucni_broj": "22080966",
+        "roof:material": "roof_tiles",
+        "roof:shape": "gabled"
+      },
+      "zupanija": "Grad Zagreb",
+      "validFrom": "2026-11-27T23:42:51Z",
+      "changeset": 192562215,
+      "osmUser": "Janjko"
+    },
+    {
+      "id": "way/1585785373",
+      "lat": 43.5318476,
+      "lon": 16.4642334,
+      "obris": [
+        [
+          16.464219,
+          43.531861
+        ],
+        [
+          16.464214,
+          43.531831
+        ],
+        [
+          16.464255,
+          43.531828
+        ],
+        [
+          16.46426,
+          43.531857
+        ],
+        [
+          16.464219,
+          43.531861
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Splitsko-dalmatinska županija",
+      "validFrom": "2026-11-28T10:07:15Z",
+      "changeset": 192573382,
+      "osmUser": "Aranc",
+      "nearestStreet": "Ivićeva ulica",
+      "nearestStreetDist": 12
+    },
+    {
+      "id": "way/1585785374",
+      "lat": 43.53190411111112,
+      "lon": 16.46407011111111,
+      "obris": [
+        [
+          16.464023,
+          43.531903
+        ],
+        [
+          16.46405,
+          43.531941
+        ],
+        [
+          16.464131,
+          43.531935
+        ],
+        [
+          16.46412,
+          43.531891
+        ],
+        [
+          16.464118,
+          43.531881
+        ],
+        [
+          16.46406,
+          43.531886
+        ],
+        [
+          16.464063,
+          43.531897
+        ],
+        [
+          16.464043,
+          43.5319
+        ],
+        [
+          16.464023,
+          43.531903
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Splitsko-dalmatinska županija",
+      "validFrom": "2026-11-28T10:07:15Z",
+      "changeset": 192573382,
+      "osmUser": "Aranc",
+      "dguAdresa": {
+        "street": "Ivićeva ulica",
+        "houseNumber": "7",
+        "settlement": "Vranjic",
+        "postcode": "21210",
+        "city": "Solin",
+        "lon": 16.464116,
+        "lat": 43.531905
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Ivićeva ulica",
+          "houseNumber": "7",
+          "settlement": "Vranjic",
+          "postcode": "21210",
+          "city": "Solin",
+          "lon": 16.464116,
+          "lat": 43.531905
+        }
+      ]
+    },
+    {
+      "id": "way/1585785375",
+      "lat": 43.5319158,
+      "lon": 16.4641468,
+      "obris": [
+        [
+          16.464131,
+          43.531935
+        ],
+        [
+          16.464181,
+          43.531933
+        ],
+        [
+          16.464171,
+          43.531885
+        ],
+        [
+          16.46412,
+          43.531891
+        ],
+        [
+          16.464131,
+          43.531935
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Splitsko-dalmatinska županija",
+      "validFrom": "2026-11-28T10:07:15Z",
+      "changeset": 192573382,
+      "osmUser": "Aranc",
+      "nearestStreet": "Ivićeva ulica",
+      "nearestStreetDist": 9
+    },
+    {
+      "id": "way/1585785376",
+      "lat": 43.53191160000001,
+      "lon": 16.464202,
+      "obris": [
+        [
+          16.464181,
+          43.531933
+        ],
+        [
+          16.464245,
+          43.531929
+        ],
+        [
+          16.464232,
+          43.531878
+        ],
+        [
+          16.464171,
+          43.531885
+        ],
+        [
+          16.464181,
+          43.531933
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Splitsko-dalmatinska županija",
+      "validFrom": "2026-11-28T10:07:15Z",
+      "changeset": 192573382,
+      "osmUser": "Aranc",
+      "nearestStreet": "Ivićeva ulica",
+      "nearestStreetDist": 9
+    },
+    {
+      "id": "way/1585788092",
+      "lat": 43.51003850000001,
+      "lon": 16.43869366666667,
+      "obris": [
+        [
+          16.438581,
+          43.509955
+        ],
+        [
+          16.43876,
+          43.509931
+        ],
+        [
+          16.438786,
+          43.510054
+        ],
+        [
+          16.438811,
+          43.510172
+        ],
+        [
+          16.438643,
+          43.510164
+        ],
+        [
+          16.438581,
+          43.509955
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Splitsko-dalmatinska županija",
+      "validFrom": "2026-11-28T10:22:51Z",
+      "changeset": 192573873,
+      "osmUser": "Aranc",
+      "dguAdresa": {
+        "street": "Kralja Tomislava",
+        "houseNumber": "7",
+        "settlement": "Split",
+        "postcode": "21000",
+        "city": "Split",
+        "lon": 16.438699,
+        "lat": 43.510037
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Kralja Tomislava",
+          "houseNumber": "7",
+          "settlement": "Split",
+          "postcode": "21000",
+          "city": "Split",
+          "lon": 16.438699,
+          "lat": 43.510037
+        }
+      ]
+    },
+    {
+      "id": "way/1585788093",
+      "lat": 43.509881,
+      "lon": 16.439444857142856,
+      "obris": [
+        [
+          16.439479,
+          43.509826
+        ],
+        [
+          16.439322,
+          43.509849
+        ],
+        [
+          16.439348,
+          43.50994
+        ],
+        [
+          16.439494,
+          43.509919
+        ],
+        [
+          16.439491,
+          43.509904
+        ],
+        [
+          16.439501,
+          43.509903
+        ],
+        [
+          16.439479,
+          43.509826
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Splitsko-dalmatinska županija",
+      "validFrom": "2026-11-28T10:22:51Z",
+      "changeset": 192573873,
+      "osmUser": "Aranc",
+      "dguAdresa": {
+        "street": "Kralja Tomislava",
+        "houseNumber": "11",
+        "settlement": "Split",
+        "postcode": "21000",
+        "city": "Split",
+        "lon": 16.43942,
+        "lat": 43.509875
+      },
+      "dguBrojJedinica": 1,
+      "dguTocke": [
+        {
+          "street": "Kralja Tomislava",
+          "houseNumber": "11",
+          "settlement": "Split",
+          "postcode": "21000",
+          "city": "Split",
+          "lon": 16.43942,
+          "lat": 43.509875
+        }
+      ]
+    },
+    {
+      "id": "way/1585788094",
+      "lat": 43.510130714285715,
+      "lon": 16.439419571428573,
+      "obris": [
+        [
+          16.439416,
+          43.51019
+        ],
+        [
+          16.439411,
+          43.510173
+        ],
+        [
+          16.439391,
+          43.510096
+        ],
+        [
+          16.439376,
+          43.510043
+        ],
+        [
+          16.439442,
+          43.510033
+        ],
+        [
+          16.439485,
+          43.51019
+        ],
+        [
+          16.439416,
+          43.51019
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Splitsko-dalmatinska županija",
+      "validFrom": "2026-11-28T10:22:51Z",
+      "changeset": 192573873,
+      "osmUser": "Aranc",
+      "nearestStreet": "Ulica Natka Nodila",
+      "nearestStreetDist": 32
+    },
+    {
+      "id": "way/1585788095",
+      "lat": 43.5101296,
+      "lon": 16.4393478,
+      "obris": [
+        [
+          16.439391,
+          43.510096
+        ],
+        [
+          16.439277,
+          43.510113
+        ],
+        [
+          16.439269,
+          43.51017
+        ],
+        [
+          16.439411,
+          43.510173
+        ],
+        [
+          16.439391,
+          43.510096
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Splitsko-dalmatinska županija",
+      "validFrom": "2026-11-28T10:22:51Z",
+      "changeset": 192573873,
+      "osmUser": "Aranc",
+      "nearestStreet": "Sinjska ulica",
+      "nearestStreetDist": 37
+    },
+    {
+      "id": "way/1585788096",
+      "lat": 43.51022028571428,
+      "lon": 16.43949,
+      "obris": [
+        [
+          16.439419,
+          43.510253
+        ],
+        [
+          16.439416,
+          43.51019
+        ],
+        [
+          16.439485,
+          43.51019
+        ],
+        [
+          16.439563,
+          43.510189
+        ],
+        [
+          16.439565,
+          43.51021
+        ],
+        [
+          16.439563,
+          43.510257
+        ],
+        [
+          16.439419,
+          43.510253
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Splitsko-dalmatinska županija",
+      "validFrom": "2026-11-28T10:22:51Z",
+      "changeset": 192573873,
+      "osmUser": "Aranc",
+      "nearestStreet": "Ulica Natka Nodila",
+      "nearestStreetDist": 27
+    },
+    {
+      "id": "way/1585788097",
+      "lat": 43.510200277777784,
+      "lon": 16.438693777777775,
+      "obris": [
+        [
+          16.438644,
+          43.510172
+        ],
+        [
+          16.438912,
+          43.510182
+        ],
+        [
+          16.43891,
+          43.510216
+        ],
+        [
+          16.438726,
+          43.510214
+        ],
+        [
+          16.438727,
+          43.510201
+        ],
+        [
+          16.438719,
+          43.510197
+        ],
+        [
+          16.438687,
+          43.510196
+        ],
+        [
+          16.438681,
+          43.510201
+        ],
+        [
+          16.438682,
+          43.510207
+        ],
+        [
+          16.438683,
+          43.510212
+        ],
+        [
+          16.438652,
+          43.510211
+        ],
+        [
+          16.438651,
+          43.510222
+        ],
+        [
+          16.438641,
+          43.510221
+        ],
+        [
+          16.43862,
+          43.510208
+        ],
+        [
+          16.438634,
+          43.510203
+        ],
+        [
+          16.438628,
+          43.510188
+        ],
+        [
+          16.438647,
+          43.510182
+        ],
+        [
+          16.438644,
+          43.510172
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Splitsko-dalmatinska županija",
+      "validFrom": "2026-11-28T10:22:51Z",
+      "changeset": 192573873,
+      "osmUser": "Aranc",
+      "nearestStreet": "Klaićeva poljana",
+      "nearestStreetDist": 27
+    },
+    {
+      "id": "way/1585788098",
+      "lat": 43.50999371428571,
+      "lon": 16.43937785714286,
+      "obris": [
+        [
+          16.439367,
+          43.510021
+        ],
+        [
+          16.439359,
+          43.509995
+        ],
+        [
+          16.439374,
+          43.509993
+        ],
+        [
+          16.439365,
+          43.509958
+        ],
+        [
+          16.4394,
+          43.509955
+        ],
+        [
+          16.439413,
+          43.510013
+        ],
+        [
+          16.439367,
+          43.510021
+        ]
+      ],
+      "tags": {
+        "building": "yes"
+      },
+      "zupanija": "Splitsko-dalmatinska županija",
+      "validFrom": "2026-11-28T10:22:51Z",
+      "changeset": 192573873,
+      "osmUser": "Aranc",
+      "nearestStreet": "Ulica Natka Nodila",
+      "nearestStreetDist": 36
+    }
+  ]
+}
