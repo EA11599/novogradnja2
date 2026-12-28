@@ -1,6 +1,6 @@
 {
   "verzija": 1,
-  "azurirano": "2026-12-21T08:31:37.802Z",
+  "azurirano": "2026-12-28T09:34:32.798Z",
   "zapisi": {
     "geo/45.88632_16.87670": {
       "idStabilan": "geo/45.88632_16.87670",
@@ -73805,6 +73805,1818 @@
       },
       "izvorDatoteka": "novogradnja-2026-12-21.json",
       "zadnjePotvrdjeno": "2026-12-21",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.70344_17.14505": {
+      "idStabilan": "geo/45.70344_17.14505",
+      "lat": 45.703439,
+      "lon": 17.145048,
+      "adresa": "Terezije Bernardete Banje 65A",
+      "naselje": "Grubišno Polje",
+      "grad": "Grubišno Polje",
+      "postanskiBroj": "43290",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 885
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.17522_17.99119": {
+      "idStabilan": "geo/45.17522_17.99119",
+      "lat": 45.175219,
+      "lon": 17.99119,
+      "adresa": "Cetinska ulica 2A",
+      "naselje": "Slavonski Brod",
+      "grad": "Slavonski Brod",
+      "postanskiBroj": "35000",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 6697
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.73594_15.99812": {
+      "idStabilan": "geo/45.73594_15.99812",
+      "lat": 45.735941,
+      "lon": 15.998122,
+      "adresa": "Nova cesta 50C",
+      "naselje": "Odra",
+      "grad": "Zagreb-Novi Zagreb",
+      "postanskiBroj": "10020",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 2046
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.86138_16.05541": {
+      "idStabilan": "geo/45.86138_16.05541",
+      "lat": 45.861378,
+      "lon": 16.055405,
+      "adresa": "Čučerska cesta 21",
+      "naselje": "Zagreb",
+      "grad": "Zagreb-Dubrava",
+      "postanskiBroj": "10040",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 2767
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.73606_15.99752": {
+      "idStabilan": "geo/45.73606_15.99752",
+      "lat": 45.736059,
+      "lon": 15.997524,
+      "adresa": "Đačka ulica 52/2",
+      "naselje": "Odra",
+      "grad": "Zagreb-Novi Zagreb",
+      "postanskiBroj": "10020",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 2046
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.73603_15.99760": {
+      "idStabilan": "geo/45.73603_15.99760",
+      "lat": 45.736033,
+      "lon": 15.997603,
+      "adresa": "Đačka ulica 52/3",
+      "naselje": "Odra",
+      "grad": "Zagreb-Novi Zagreb",
+      "postanskiBroj": "10020",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 2046
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.81213_15.90994": {
+      "idStabilan": "geo/45.81213_15.90994",
+      "lat": 45.812134,
+      "lon": 15.909937,
+      "adresa": "Ilica 464",
+      "naselje": "Zagreb",
+      "grad": "Zagreb-Susedgrad",
+      "postanskiBroj": "10090",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 7468
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.02482_14.14511": {
+      "idStabilan": "geo/45.02482_14.14511",
+      "lat": 45.024816,
+      "lon": 14.145108,
+      "adresa": "Drenje 1B",
+      "naselje": "Drenje",
+      "grad": "Labin",
+      "postanskiBroj": "52220",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 520
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.22214_13.83542": {
+      "idStabilan": "geo/45.22214_13.83542",
+      "lat": 45.222142,
+      "lon": 13.835418,
+      "adresa": "Peljaki 80G",
+      "naselje": "Tinjan",
+      "grad": "Tinjan",
+      "postanskiBroj": "52444",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 365
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.52961_15.51744": {
+      "idStabilan": "geo/45.52961_15.51744",
+      "lat": 45.529615,
+      "lon": 15.517438,
+      "adresa": "Seljani 15B",
+      "naselje": "Karlovac",
+      "grad": "Karlovac",
+      "postanskiBroj": "47000",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 1391
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.21563_15.22913": {
+      "idStabilan": "geo/45.21563_15.22913",
+      "lat": 45.21563,
+      "lon": 15.229126,
+      "adresa": "Ribarići 18G",
+      "naselje": "Ribarići",
+      "grad": "Ogulin",
+      "postanskiBroj": "47300",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 381
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/46.13163_16.18362": {
+      "idStabilan": "geo/46.13163_16.18362",
+      "lat": 46.131631,
+      "lon": 16.183622,
+      "adresa": "Pažurovec 41",
+      "naselje": "Pažurovec",
+      "grad": "Budinščina",
+      "postanskiBroj": "49284",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 489
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/44.64395_15.39763": {
+      "idStabilan": "geo/44.64395_15.39763",
+      "lat": 44.643948,
+      "lon": 15.39763,
+      "adresa": "Bukovac Perušićki 13B",
+      "naselje": "Bukovac Perušićki",
+      "grad": "Perušić",
+      "postanskiBroj": "53202",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 1021
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/44.54399_15.31230": {
+      "idStabilan": "geo/44.54399_15.31230",
+      "lat": 44.54399,
+      "lon": 15.312295,
+      "adresa": "Debelo Brdo I 19B",
+      "naselje": "Debelo Brdo I",
+      "grad": "Gospić",
+      "postanskiBroj": "53000",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 267
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.53105_18.62362": {
+      "idStabilan": "geo/45.53105_18.62362",
+      "lat": 45.531048,
+      "lon": 18.623623,
+      "adresa": "Ulica svetog Leopolda Bogdana Mandića 243",
+      "naselje": "Osijek",
+      "grad": "Osijek",
+      "postanskiBroj": "31000",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 2171
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.25424_18.25421": {
+      "idStabilan": "geo/45.25424_18.25421",
+      "lat": 45.254236,
+      "lon": 18.254215,
+      "adresa": "Braće Radića 33",
+      "naselje": "Trnava",
+      "grad": "Trnava",
+      "postanskiBroj": "31411",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 741
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.25245_18.40872": {
+      "idStabilan": "geo/45.25245_18.40872",
+      "lat": 45.252451,
+      "lon": 18.408718,
+      "adresa": "Ulica žrtava Domovinskog rata 12",
+      "naselje": "Piškorevci",
+      "grad": "Piškorevci",
+      "postanskiBroj": "31417",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 1375
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.37514_14.41874": {
+      "idStabilan": "geo/45.37514_14.41874",
+      "lat": 45.375139,
+      "lon": 14.418737,
+      "adresa": "Benčani 22A",
+      "naselje": "Saršoni",
+      "grad": "Viškovo",
+      "postanskiBroj": "51216",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 1446
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/44.82530_14.71241": {
+      "idStabilan": "geo/44.82530_14.71241",
+      "lat": 44.8253,
+      "lon": 14.712411,
+      "adresa": "Lopar 285E",
+      "naselje": "Lopar",
+      "grad": "Lopar",
+      "postanskiBroj": "51281",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 357
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.31750_14.82863": {
+      "idStabilan": "geo/45.31750_14.82863",
+      "lat": 45.317503,
+      "lon": 14.828629,
+      "adresa": "Sunger 3D",
+      "naselje": "Sunger",
+      "grad": "Mrkopalj",
+      "postanskiBroj": "51315",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 413
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.17344_14.71343": {
+      "idStabilan": "geo/45.17344_14.71343",
+      "lat": 45.173443,
+      "lon": 14.713429,
+      "adresa": "Gornja draga 37C",
+      "naselje": "Crikvenica",
+      "grad": "Crikvenica",
+      "postanskiBroj": "51260",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 1526
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.25340_14.26234": {
+      "idStabilan": "geo/45.25340_14.26234",
+      "lat": 45.253402,
+      "lon": 14.262337,
+      "adresa": "Donji Kraj 8",
+      "naselje": "Kraj",
+      "grad": "Mošćenička Draga",
+      "postanskiBroj": "51417",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 366
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.39243_14.30995": {
+      "idStabilan": "geo/45.39243_14.30995",
+      "lat": 45.392431,
+      "lon": 14.309945,
+      "adresa": "Jurdani 50C",
+      "naselje": "Jurdani",
+      "grad": "Jurdani",
+      "postanskiBroj": "51213",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 711
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.31056_14.26718": {
+      "idStabilan": "geo/45.31056_14.26718",
+      "lat": 45.310561,
+      "lon": 14.267183,
+      "adresa": "Oprić 90B",
+      "naselje": "Oprić",
+      "grad": "Lovran",
+      "postanskiBroj": "51415",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 1876
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.29940_14.26204": {
+      "idStabilan": "geo/45.29940_14.26204",
+      "lat": 45.299398,
+      "lon": 14.26204,
+      "adresa": "Dobreć 47H",
+      "naselje": "Dobreć",
+      "grad": "Lovran",
+      "postanskiBroj": "51415",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 2205
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.26543_14.60817": {
+      "idStabilan": "geo/45.26543_14.60817",
+      "lat": 45.265425,
+      "lon": 14.608173,
+      "adresa": "Mali Dol 15A",
+      "naselje": "Mali Dol",
+      "grad": "Križišće",
+      "postanskiBroj": "51241",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 1047
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.12812_14.52912": {
+      "idStabilan": "geo/45.12812_14.52912",
+      "lat": 45.128121,
+      "lon": 14.529116,
+      "adresa": "Joakima Tončića 24",
+      "naselje": "Malinska",
+      "grad": "Malinska",
+      "postanskiBroj": "51511",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 2653
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/43.73166_15.94990": {
+      "idStabilan": "geo/43.73166_15.94990",
+      "lat": 43.73166,
+      "lon": 15.9499,
+      "adresa": "Škugori 80A",
+      "naselje": "Dubrava kod Šibenika",
+      "grad": "Šibenik",
+      "postanskiBroj": "22000",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 792
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/43.54214_15.95663": {
+      "idStabilan": "geo/43.54214_15.95663",
+      "lat": 43.542135,
+      "lon": 15.956633,
+      "adresa": "Hrvojeva 1D",
+      "naselje": "Zečevo Rogozničko",
+      "grad": "Rogoznica",
+      "postanskiBroj": "22203",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 1545
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.49564_16.36256": {
+      "idStabilan": "geo/45.49564_16.36256",
+      "lat": 45.49564,
+      "lon": 16.36256,
+      "adresa": "Zagrebačka ulica 55",
+      "naselje": "Sisak",
+      "grad": "Sisak",
+      "postanskiBroj": "44000",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 3476
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.41560_16.44514": {
+      "idStabilan": "geo/45.41560_16.44514",
+      "lat": 45.415595,
+      "lon": 16.445142,
+      "adresa": "D. Komarevo cesta 75A",
+      "naselje": "Donje Komarevo",
+      "grad": "Sisak-Caprag",
+      "postanskiBroj": "44010",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 439
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/43.55378_16.50995": {
+      "idStabilan": "geo/43.55378_16.50995",
+      "lat": 43.553776,
+      "lon": 16.50995,
+      "adresa": "Niz Bili brig 27",
+      "naselje": "Klis",
+      "grad": "Klis",
+      "postanskiBroj": "21231",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 1985
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/43.52078_16.22501": {
+      "idStabilan": "geo/43.52078_16.22501",
+      "lat": 43.520784,
+      "lon": 16.225007,
+      "adresa": "Put Vlaške 21A",
+      "naselje": "Seget Donji",
+      "grad": "Seget Donji",
+      "postanskiBroj": "21218",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 1428
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/43.68894_16.50324": {
+      "idStabilan": "geo/43.68894_16.50324",
+      "lat": 43.688945,
+      "lon": 16.503237,
+      "adresa": "Sutina-Milina I 37",
+      "naselje": "Sutina",
+      "grad": "Neorić",
+      "postanskiBroj": "21247",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 714
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/43.70893_16.65761": {
+      "idStabilan": "geo/43.70893_16.65761",
+      "lat": 43.70893,
+      "lon": 16.657615,
+      "adresa": "Glavice 730B",
+      "naselje": "Glavice",
+      "grad": "Sinj",
+      "postanskiBroj": "21230",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 3053
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/43.48326_16.58027": {
+      "idStabilan": "geo/43.48326_16.58027",
+      "lat": 43.483257,
+      "lon": 16.580266,
+      "adresa": "Cesta don Petra Cara 207",
+      "naselje": "Gornja Podstrana",
+      "grad": "Podstrana",
+      "postanskiBroj": "21312",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 465
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/46.22091_16.28205": {
+      "idStabilan": "geo/46.22091_16.28205",
+      "lat": 46.220912,
+      "lon": 16.282051,
+      "adresa": "Završje Podbelsko 182A",
+      "naselje": "Završje Podbelsko",
+      "grad": "Radovan",
+      "postanskiBroj": "42242",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 994
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.28167_18.82235": {
+      "idStabilan": "geo/45.28167_18.82235",
+      "lat": 45.281666,
+      "lon": 18.822352,
+      "adresa": "Ulica anđela Gabrijela 30",
+      "naselje": "Vinkovci",
+      "grad": "Vinkovci",
+      "postanskiBroj": "32100",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 5408
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/44.24684_15.21540": {
+      "idStabilan": "geo/44.24684_15.21540",
+      "lat": 44.246841,
+      "lon": 15.215401,
+      "adresa": "Modrići I ulica 5",
+      "naselje": "Vrsi",
+      "grad": "Vrsi",
+      "postanskiBroj": "23235",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 1337
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/44.02130_15.59972": {
+      "idStabilan": "geo/44.02130_15.59972",
+      "lat": 44.021305,
+      "lon": 15.599722,
+      "adresa": "Šopot 130B",
+      "naselje": "Šopot",
+      "grad": "Benkovac",
+      "postanskiBroj": "23420",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 833
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/43.93848_15.44862": {
+      "idStabilan": "geo/43.93848_15.44862",
+      "lat": 43.938482,
+      "lon": 15.448622,
+      "adresa": "Ul. Ljudevita Gaja 11B",
+      "naselje": "Biograd na Moru",
+      "grad": "Biograd na Moru",
+      "postanskiBroj": "23210",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 3022
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/44.28012_15.47412": {
+      "idStabilan": "geo/44.28012_15.47412",
+      "lat": 44.280124,
+      "lon": 15.474122,
+      "adresa": "Damira Tomljanovića-Gavrana 17E",
+      "naselje": "Seline",
+      "grad": "Starigrad Paklenica",
+      "postanskiBroj": "23244",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 1037
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/44.24553_15.13695": {
+      "idStabilan": "geo/44.24553_15.13695",
+      "lat": 44.245529,
+      "lon": 15.136952,
+      "adresa": "Put Mletka 10E",
+      "naselje": "Privlaka",
+      "grad": "Privlaka",
+      "postanskiBroj": "23233",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 1398
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/44.21639_15.16036": {
+      "idStabilan": "geo/44.21639_15.16036",
+      "lat": 44.216392,
+      "lon": 15.160359,
+      "adresa": "Punta V 43",
+      "naselje": "Zaton",
+      "grad": "Nin",
+      "postanskiBroj": "23232",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 890
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/44.01867_15.40820": {
+      "idStabilan": "geo/44.01867_15.40820",
+      "lat": 44.018666,
+      "lon": 15.408199,
+      "adresa": "Donje Raštane 5L",
+      "naselje": "Donje Raštane",
+      "grad": "Sveti Filip i Jakov",
+      "postanskiBroj": "23207",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 508
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/44.08061_15.43793": {
+      "idStabilan": "geo/44.08061_15.43793",
+      "lat": 44.080614,
+      "lon": 15.437932,
+      "adresa": "Ulica Domovinskog rata 40",
+      "naselje": "Prkos",
+      "grad": "Škabrnja",
+      "postanskiBroj": "23223",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 427
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.92280_16.57847": {
+      "idStabilan": "geo/45.92280_16.57847",
+      "lat": 45.922797,
+      "lon": 16.578468,
+      "adresa": "Haganj 205B",
+      "naselje": "Haganj",
+      "grad": "Nova Kapela",
+      "postanskiBroj": "10343",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 453
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.78405_15.80009": {
+      "idStabilan": "geo/45.78405_15.80009",
+      "lat": 45.784047,
+      "lon": 15.800094,
+      "adresa": "Listopadska ulica 16",
+      "naselje": "Kerestinec",
+      "grad": "Sveta Nedelja",
+      "postanskiBroj": "10431",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 2385
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.76944_15.83332": {
+      "idStabilan": "geo/45.76944_15.83332",
+      "lat": 45.769444,
+      "lon": 15.833324,
+      "adresa": "Zavrti 19",
+      "naselje": "Stupnički Obrež",
+      "grad": "Gornji Stupnik",
+      "postanskiBroj": "10255",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 2151
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.76940_15.83340": {
+      "idStabilan": "geo/45.76940_15.83340",
+      "lat": 45.769396,
+      "lon": 15.8334,
+      "adresa": "Zavrti 21",
+      "naselje": "Stupnički Obrež",
+      "grad": "Gornji Stupnik",
+      "postanskiBroj": "10255",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 2151
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.76935_15.83349": {
+      "idStabilan": "geo/45.76935_15.83349",
+      "lat": 45.769346,
+      "lon": 15.833494,
+      "adresa": "Zavrti 23",
+      "naselje": "Stupnički Obrež",
+      "grad": "Gornji Stupnik",
+      "postanskiBroj": "10255",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 2151
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.79489_15.79640": {
+      "idStabilan": "geo/45.79489_15.79640",
+      "lat": 45.79489,
+      "lon": 15.796396,
+      "adresa": "Ulica Rakajka 24A",
+      "naselje": "Novaki",
+      "grad": "Sveta Nedelja",
+      "postanskiBroj": "10431",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 2974
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.72317_16.08661": {
+      "idStabilan": "geo/45.72317_16.08661",
+      "lat": 45.72317,
+      "lon": 16.086611,
+      "adresa": "Ulica Martina pl. Tercela 22",
+      "naselje": "Velika Gorica",
+      "grad": "Velika Gorica",
+      "postanskiBroj": "10410",
+      "presuda": "novogradnja",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) nema zgradu na ovoj lokaciji, a adresa je dodijeljena 2026-12-28. - vjerojatno sagrađeno nakon 2024.",
+      "msNalaz": {
+        "ima": false,
+        "pregledano": 2331
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.84490_16.03464": {
+      "idStabilan": "geo/45.84490_16.03464",
+      "lat": 45.844899,
+      "lon": 16.034637,
+      "adresa": "Žuti jarak 7",
+      "naselje": "Zagreb",
+      "grad": "Zagreb-Dubrava",
+      "postanskiBroj": "10040",
+      "presuda": "legalizacija",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) ima zgradu na ovoj lokaciji - objekt je postojao prije, adresa je naknadno dodijeljena.",
+      "msNalaz": {
+        "ima": true,
+        "pregledano": 4086,
+        "kako": "blizu",
+        "udaljenostCentara": 11,
+        "udaljenostDoRuba": 7,
+        "povrsinaMs": 22,
+        "visinaMs": null
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.26371_13.88016": {
+      "idStabilan": "geo/45.26371_13.88016",
+      "lat": 45.263715,
+      "lon": 13.880159,
+      "adresa": "Trviž 2E",
+      "naselje": "Trviž",
+      "grad": "Pazin",
+      "postanskiBroj": "52000",
+      "presuda": "legalizacija",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) ima zgradu na ovoj lokaciji - objekt je postojao prije, adresa je naknadno dodijeljena.",
+      "msNalaz": {
+        "ima": true,
+        "pregledano": 466,
+        "kako": "centar-u-obrisu",
+        "udaljenostCentara": 1,
+        "udaljenostDoRuba": 0,
+        "povrsinaMs": 128,
+        "visinaMs": null
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.39604_15.49585": {
+      "idStabilan": "geo/45.39604_15.49585",
+      "lat": 45.396038,
+      "lon": 15.495852,
+      "adresa": "Mrežnički Novaki 44",
+      "naselje": "Mrežnički Novaki",
+      "grad": "Duga Resa",
+      "postanskiBroj": "47250",
+      "presuda": "legalizacija",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) ima zgradu na ovoj lokaciji - objekt je postojao prije, adresa je naknadno dodijeljena.",
+      "msNalaz": {
+        "ima": true,
+        "pregledano": 391,
+        "kako": "blizu",
+        "udaljenostCentara": 7,
+        "udaljenostDoRuba": 3,
+        "povrsinaMs": 65,
+        "visinaMs": null
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.39740_15.49509": {
+      "idStabilan": "geo/45.39740_15.49509",
+      "lat": 45.397402,
+      "lon": 15.495089,
+      "adresa": "Mrežnički Novaki 43A",
+      "naselje": "Mrežnički Novaki",
+      "grad": "Duga Resa",
+      "postanskiBroj": "47250",
+      "presuda": "legalizacija",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) ima zgradu na ovoj lokaciji - objekt je postojao prije, adresa je naknadno dodijeljena.",
+      "msNalaz": {
+        "ima": true,
+        "pregledano": 391,
+        "kako": "blizu",
+        "udaljenostCentara": 8,
+        "udaljenostDoRuba": 4,
+        "povrsinaMs": 83,
+        "visinaMs": null
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.42460_15.61899": {
+      "idStabilan": "geo/45.42460_15.61899",
+      "lat": 45.424605,
+      "lon": 15.61899,
+      "adresa": "Cerovac Vukmanićki 94A",
+      "naselje": "Cerovac Vukmanićki",
+      "grad": "Karlovac",
+      "postanskiBroj": "47000",
+      "presuda": "legalizacija",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) ima zgradu na ovoj lokaciji - objekt je postojao prije, adresa je naknadno dodijeljena.",
+      "msNalaz": {
+        "ima": true,
+        "pregledano": 632,
+        "kako": "centar-u-obrisu",
+        "udaljenostCentara": 4,
+        "udaljenostDoRuba": 0,
+        "povrsinaMs": 124,
+        "visinaMs": null
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.45345_18.65764": {
+      "idStabilan": "geo/45.45345_18.65764",
+      "lat": 45.453452,
+      "lon": 18.657637,
+      "adresa": "Vladimira Nazora 51",
+      "naselje": "Ernestinovo",
+      "grad": "Ernestinovo",
+      "postanskiBroj": "31215",
+      "presuda": "legalizacija",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) ima zgradu na ovoj lokaciji - objekt je postojao prije, adresa je naknadno dodijeljena.",
+      "msNalaz": {
+        "ima": true,
+        "pregledano": 1127,
+        "kako": "blizu",
+        "udaljenostCentara": 9,
+        "udaljenostDoRuba": 1,
+        "povrsinaMs": 220,
+        "visinaMs": null
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.02271_14.56419": {
+      "idStabilan": "geo/45.02271_14.56419",
+      "lat": 45.022708,
+      "lon": 14.564191,
+      "adresa": "Crikvenička 24",
+      "naselje": "Krk",
+      "grad": "Krk",
+      "postanskiBroj": "51500",
+      "presuda": "legalizacija",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) ima zgradu na ovoj lokaciji - objekt je postojao prije, adresa je naknadno dodijeljena.",
+      "msNalaz": {
+        "ima": true,
+        "pregledano": 2178,
+        "kako": "centar-u-obrisu",
+        "udaljenostCentara": 5,
+        "udaljenostDoRuba": 0,
+        "povrsinaMs": 162,
+        "visinaMs": null
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/43.69574_15.95291": {
+      "idStabilan": "geo/43.69574_15.95291",
+      "lat": 43.695736,
+      "lon": 15.95291,
+      "adresa": "Šišara 20",
+      "naselje": "Donje Polje",
+      "grad": "Šibenik-Ražine",
+      "postanskiBroj": "22020",
+      "presuda": "legalizacija",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) ima zgradu na ovoj lokaciji - objekt je postojao prije, adresa je naknadno dodijeljena.",
+      "msNalaz": {
+        "ima": true,
+        "pregledano": 306,
+        "kako": "centar-u-obrisu",
+        "udaljenostCentara": 1,
+        "udaljenostDoRuba": 0,
+        "povrsinaMs": 74,
+        "visinaMs": null
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/43.68655_16.09032": {
+      "idStabilan": "geo/43.68655_16.09032",
+      "lat": 43.686552,
+      "lon": 16.090323,
+      "adresa": "Celići 1B",
+      "naselje": "Slivno",
+      "grad": "Perković",
+      "postanskiBroj": "22205",
+      "presuda": "legalizacija",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) ima zgradu na ovoj lokaciji - objekt je postojao prije, adresa je naknadno dodijeljena.",
+      "msNalaz": {
+        "ima": true,
+        "pregledano": 335,
+        "kako": "blizu",
+        "udaljenostCentara": 8,
+        "udaljenostDoRuba": 6,
+        "povrsinaMs": 59,
+        "visinaMs": null
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/43.58769_16.57735": {
+      "idStabilan": "geo/43.58769_16.57735",
+      "lat": 43.587692,
+      "lon": 16.577349,
+      "adresa": "Ulica sv. Mihovila 2A",
+      "naselje": "Dugopolje",
+      "grad": "Dugopolje",
+      "postanskiBroj": "21204",
+      "presuda": "legalizacija",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) ima zgradu na ovoj lokaciji - objekt je postojao prije, adresa je naknadno dodijeljena.",
+      "msNalaz": {
+        "ima": true,
+        "pregledano": 854,
+        "kako": "centar-u-obrisu",
+        "udaljenostCentara": 9,
+        "udaljenostDoRuba": 0,
+        "povrsinaMs": 1179,
+        "visinaMs": null
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/43.58342_16.59931": {
+      "idStabilan": "geo/43.58342_16.59931",
+      "lat": 43.583425,
+      "lon": 16.599309,
+      "adresa": "Ulica kralja Zvonimira 4",
+      "naselje": "Dugopolje",
+      "grad": "Dugopolje",
+      "postanskiBroj": "21204",
+      "presuda": "legalizacija",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) ima zgradu na ovoj lokaciji - objekt je postojao prije, adresa je naknadno dodijeljena.",
+      "msNalaz": {
+        "ima": true,
+        "pregledano": 1613,
+        "kako": "centar-u-obrisu",
+        "udaljenostCentara": 6,
+        "udaljenostDoRuba": 0,
+        "povrsinaMs": 225,
+        "visinaMs": null
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/43.98961_15.49416": {
+      "idStabilan": "geo/43.98961_15.49416",
+      "lat": 43.989609,
+      "lon": 15.494158,
+      "adresa": "Kakma 83E",
+      "naselje": "Kakma",
+      "grad": "Polača",
+      "postanskiBroj": "23423",
+      "presuda": "legalizacija",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) ima zgradu na ovoj lokaciji - objekt je postojao prije, adresa je naknadno dodijeljena.",
+      "msNalaz": {
+        "ima": true,
+        "pregledano": 532,
+        "kako": "blizu",
+        "udaljenostCentara": 8,
+        "udaljenostDoRuba": 6,
+        "povrsinaMs": 16,
+        "visinaMs": null
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.90321_15.69347": {
+      "idStabilan": "geo/45.90321_15.69347",
+      "lat": 45.903212,
+      "lon": 15.69347,
+      "adresa": "Šišljage 12",
+      "naselje": "Vukovo Selo",
+      "grad": "Šenkovec",
+      "postanskiBroj": "10292",
+      "presuda": "legalizacija",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) ima zgradu na ovoj lokaciji - objekt je postojao prije, adresa je naknadno dodijeljena.",
+      "msNalaz": {
+        "ima": true,
+        "pregledano": 1896,
+        "kako": "centar-u-obrisu",
+        "udaljenostCentara": 5,
+        "udaljenostDoRuba": 0,
+        "povrsinaMs": 53,
+        "visinaMs": null
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
+      "provjera": {
+        "status": null,
+        "biljeska": "",
+        "kada": null
+      },
+      "napomeneSustava": []
+    },
+    "geo/45.94250_16.35607": {
+      "idStabilan": "geo/45.94250_16.35607",
+      "lat": 45.942496,
+      "lon": 16.356068,
+      "adresa": "Kolenica 5G",
+      "naselje": "Kolenica",
+      "grad": "Rakovec",
+      "postanskiBroj": "10347",
+      "presuda": "legalizacija",
+      "prvoDetektirano": "2026-12-28",
+      "uneseno": "2026-12-28T09:34:32.798Z",
+      "msIzdanje": "2026-08-13",
+      "obrazlozenje": "Microsoft (izdanje 2026-08-13, snimke do 2024.) ima zgradu na ovoj lokaciji - objekt je postojao prije, adresa je naknadno dodijeljena.",
+      "msNalaz": {
+        "ima": true,
+        "pregledano": 583,
+        "kako": "blizu",
+        "udaljenostCentara": 5,
+        "udaljenostDoRuba": 1,
+        "povrsinaMs": 45,
+        "visinaMs": null
+      },
+      "izvorDatoteka": "novogradnja-2026-12-28.json",
+      "zadnjePotvrdjeno": "2026-12-28",
       "provjera": {
         "status": null,
         "biljeska": "",

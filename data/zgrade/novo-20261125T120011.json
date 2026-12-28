@@ -8456,7 +8456,14 @@
           "lon": 16.333731,
           "lat": 46.493222
         }
-      ]
+      ],
+      "dguNovaAdresaPoklapanje": {
+        "street": "Železna Gora",
+        "houseNumber": "182B",
+        "datum": "2026-12-07",
+        "udaljenostM": 0,
+        "unutarObrisa": true
+      }
     },
     {
       "id": "way/1583382044",
@@ -10534,7 +10541,14 @@
           "lon": 16.333231,
           "lat": 46.497617
         }
-      ]
+      ],
+      "dguNovaAdresaPoklapanje": {
+        "street": "Jurovčak",
+        "houseNumber": "29B",
+        "datum": "2026-09-21",
+        "udaljenostM": 0,
+        "unutarObrisa": true
+      }
     },
     {
       "id": "way/1583411476",
@@ -10669,7 +10683,14 @@
       "changeset": 192327505,
       "osmUser": "Matija Nalis",
       "nearestStreet": "Grabrovnik",
-      "nearestStreetDist": 20
+      "nearestStreetDist": 20,
+      "dguNovaAdresaPoklapanje": {
+        "street": "Grabrovnik",
+        "houseNumber": "95",
+        "datum": "2026-11-16",
+        "udaljenostM": 7.3,
+        "unutarObrisa": false
+      }
     },
     {
       "id": "way/1583412891",
